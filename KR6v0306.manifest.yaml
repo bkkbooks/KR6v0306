@@ -1,0 +1,12449 @@
+canonical_identifier: bkk:krp/KR6v0306/v1
+canonical_location: https://kanripo.org/bkk/KR6v0306/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 發趣論
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B06/B06n0007.xml
+    old_id: B06n0007
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0306_000.yaml, hash: 'sha256:aa59923dee420ef3294a88338582c5af0e6c99daac7ad4fe2f5e63a4a3c0965c'}
+  - {seq: 1, filename: KR6v0306_001.yaml, hash: 'sha256:03bac17fb52ad27ac301582836286e543929fa1f6e22a54eb3ccb72aa78bccd6'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0306_001.markers.yaml, hash: 'sha256:28d5a0cd56c15e6dd6aba1a6e8a87bbd5ed5faffdea1de82cd05f4e76a92378a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0306_B_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 110350
+  label: 論部五發趣論一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1
+    span:
+    - body
+    - 21
+    - 21
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-2
+    span:
+    - body
+    - 23
+    - 23
+  label: 發趣論一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-3
+    span:
+    - body
+    - 777
+    - 777
+  label: 大發趣論注
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-4
+    span:
+    - body
+    - 1067
+    - 1067
+  label: 論部五　發趣論一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-5
+    span:
+    - body
+    - 1085
+    - 1085
+  label: 論母設置分〔緣略說〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-6
+    span:
+    - body
+    - 1093
+    - 1093
+  label: 一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-7
+    span:
+    - body
+    - 1168
+    - 1168
+  label: 緣分別分〔緣廣說〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-8
+    span:
+    - body
+    - 1175
+    - 1175
+  label: 二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-9
+    span:
+    - body
+    - 1202
+    - 1202
+  label: 三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-10
+    span:
+    - body
+    - 1397
+    - 1397
+  label: 四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-11
+    span:
+    - body
+    - 1537
+    - 1537
+  label: 五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-12
+    span:
+    - body
+    - 1974
+    - 1974
+  label: 六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-13
+    span:
+    - body
+    - 2430
+    - 2430
+  label: 七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-14
+    span:
+    - body
+    - 2530
+    - 2530
+  label: 八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-15
+    span:
+    - body
+    - 2572
+    - 2572
+  label: 九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-16
+    span:
+    - body
+    - 2763
+    - 2763
+  label: 一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-17
+    span:
+    - body
+    - 2959
+    - 2959
+  label: 一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-18
+    span:
+    - body
+    - 3242
+    - 3242
+  label: 一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-19
+    span:
+    - body
+    - 3272
+    - 3272
+  label: 一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-20
+    span:
+    - body
+    - 3343
+    - 3343
+  label: 一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-21
+    span:
+    - body
+    - 3389
+    - 3389
+  label: 一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-22
+    span:
+    - body
+    - 3412
+    - 3412
+  label: 一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-23
+    span:
+    - body
+    - 3453
+    - 3453
+  label: 一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-24
+    span:
+    - body
+    - 3587
+    - 3587
+  label: 一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-25
+    span:
+    - body
+    - 3620
+    - 3620
+  label: 一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-26
+    span:
+    - body
+    - 3649
+    - 3649
+  label: 二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-27
+    span:
+    - body
+    - 3668
+    - 3668
+  label: 二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-28
+    span:
+    - body
+    - 3714
+    - 3714
+  label: 二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-29
+    span:
+    - body
+    - 4031
+    - 4031
+  label: 二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-30
+    span:
+    - body
+    - 4065
+    - 4065
+  label: 二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-31
+    span:
+    - body
+    - 4097
+    - 4097
+  label: 二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-32
+    span:
+    - body
+    - 4430
+    - 4430
+  label: 順三法發趣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-33
+    span:
+    - body
+    - 4435
+    - 4435
+  label: 善三法第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-34
+    span:
+    - body
+    - 4440
+    - 4440
+  label: 第一章　相緣分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-35
+    span:
+    - body
+    - 4446
+    - 4446
+  label: 一　施設分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-36
+    span:
+    - body
+    - 4450
+    - 4450
+  label: 二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-37
+    span:
+    - body
+    - 4568
+    - 4568
+  label: 二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-38
+    span:
+    - body
+    - 4693
+    - 4693
+  label: 二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-39
+    span:
+    - body
+    - 4817
+    - 4817
+  label: 二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-40
+    span:
+    - body
+    - 4956
+    - 4956
+  label: 三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-41
+    span:
+    - body
+    - 5101
+    - 5101
+  label: 三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-42
+    span:
+    - body
+    - 5240
+    - 5240
+  label: 三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-43
+    span:
+    - body
+    - 5392
+    - 5392
+  label: 三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-44
+    span:
+    - body
+    - 5429
+    - 5429
+  label: 三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-45
+    span:
+    - body
+    - 5525
+    - 5525
+  label: 三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-46
+    span:
+    - body
+    - 5651
+    - 5651
+  label: 三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-47
+    span:
+    - body
+    - 5703
+    - 5703
+  label: 三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-48
+    span:
+    - body
+    - 5762
+    - 5762
+  label: 三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-49
+    span:
+    - body
+    - 5817
+    - 5817
+  label: 三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-50
+    span:
+    - body
+    - 5866
+    - 5866
+  label: 四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-51
+    span:
+    - body
+    - 5896
+    - 5896
+  label: 四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-52
+    span:
+    - body
+    - 6012
+    - 6012
+  label: 四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-53
+    span:
+    - body
+    - 6070
+    - 6070
+  label: 四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-54
+    span:
+    - body
+    - 6118
+    - 6118
+  label: 四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-55
+    span:
+    - body
+    - 6183
+    - 6183
+  label: 四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-56
+    span:
+    - body
+    - 6221
+    - 6221
+  label: 四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-57
+    span:
+    - body
+    - 6390
+    - 6390
+  label: 四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-58
+    span:
+    - body
+    - 6483
+    - 6483
+  label: 四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-59
+    span:
+    - body
+    - 6544
+    - 6544
+  label: 四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-60
+    span:
+    - body
+    - 6589
+    - 6589
+  label: 五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-61
+    span:
+    - body
+    - 6790
+    - 6790
+  label: 五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-62
+    span:
+    - body
+    - 6970
+    - 6970
+  label: 五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-63
+    span:
+    - body
+    - 7022
+    - 7022
+  label: 五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-64
+    span:
+    - body
+    - 7108
+    - 7108
+  label: 五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-65
+    span:
+    - body
+    - 7129
+    - 7129
+  label: 五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-66
+    span:
+    - body
+    - 7301
+    - 7301
+  label: 二　廣說分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-67
+    span:
+    - body
+    - 7305
+    - 7305
+  label: 第一節　順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-68
+    span:
+    - body
+    - 7309
+    - 7309
+  label: 五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-69
+    span:
+    - body
+    - 7770
+    - 7770
+  label: 五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-70
+    span:
+    - body
+    - 7930
+    - 7930
+  label: 五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-71
+    span:
+    - body
+    - 8340
+    - 8340
+  label: 五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-72
+    span:
+    - body
+    - 8380
+    - 8380
+  label: 六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-73
+    span:
+    - body
+    - 9012
+    - 9012
+  label: 六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-74
+    span:
+    - body
+    - 9256
+    - 9256
+  label: 六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-75
+    span:
+    - body
+    - 9287
+    - 9287
+  label: 六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-76
+    span:
+    - body
+    - 9320
+    - 9320
+  label: 六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-77
+    span:
+    - body
+    - 9466
+    - 9466
+  label: 六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-78
+    span:
+    - body
+    - 9584
+    - 9584
+  label: 六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-79
+    span:
+    - body
+    - 9783
+    - 9783
+  label: 六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-80
+    span:
+    - body
+    - 9940
+    - 9940
+  label: 六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-81
+    span:
+    - body
+    - 10113
+    - 10113
+  label: 六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-82
+    span:
+    - body
+    - 10176
+    - 10176
+  label: 七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-83
+    span:
+    - body
+    - 10205
+    - 10205
+  label: 七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-84
+    span:
+    - body
+    - 10236
+    - 10236
+  label: 七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-85
+    span:
+    - body
+    - 10891
+    - 10891
+  label: 七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-86
+    span:
+    - body
+    - 10923
+    - 10923
+  label: 七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-87
+    span:
+    - body
+    - 10954
+    - 10954
+  label: 七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-88
+    span:
+    - body
+    - 11002
+    - 11002
+  label: 七六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-89
+    span:
+    - body
+    - 11092
+    - 11092
+  label: 七七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-90
+    span:
+    - body
+    - 11185
+    - 11185
+  label: 七八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-91
+    span:
+    - body
+    - 11277
+    - 11277
+  label: 七九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-92
+    span:
+    - body
+    - 11356
+    - 11356
+  label: 八〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-93
+    span:
+    - body
+    - 11400
+    - 11400
+  label: 八一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-94
+    span:
+    - body
+    - 11459
+    - 11459
+  label: 八二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-95
+    span:
+    - body
+    - 11524
+    - 11524
+  label: 八三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-96
+    span:
+    - body
+    - 11636
+    - 11636
+  label: 八四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-97
+    span:
+    - body
+    - 11729
+    - 11729
+  label: 八五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-98
+    span:
+    - body
+    - 11894
+    - 11894
+  label: 八六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-99
+    span:
+    - body
+    - 11935
+    - 11935
+  label: 第二節　逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-100
+    span:
+    - body
+    - 11939
+    - 11939
+  label: 八七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-101
+    span:
+    - body
+    - 12212
+    - 12212
+  label: 八八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-102
+    span:
+    - body
+    - 12500
+    - 12500
+  label: 八九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-103
+    span:
+    - body
+    - 13033
+    - 13033
+  label: 九〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-104
+    span:
+    - body
+    - 13083
+    - 13083
+  label: 九一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-105
+    span:
+    - body
+    - 13330
+    - 13330
+  label: 九二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-106
+    span:
+    - body
+    - 13370
+    - 13370
+  label: 九三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-107
+    span:
+    - body
+    - 13810
+    - 13810
+  label: 九四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-108
+    span:
+    - body
+    - 13834
+    - 13834
+  label: 九五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-109
+    span:
+    - body
+    - 13873
+    - 13873
+  label: 九六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-110
+    span:
+    - body
+    - 14008
+    - 14008
+  label: 九七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-111
+    span:
+    - body
+    - 14275
+    - 14275
+  label: 九八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-112
+    span:
+    - body
+    - 14330
+    - 14330
+  label: 九九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-113
+    span:
+    - body
+    - 14394
+    - 14394
+  label: 一〇〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-114
+    span:
+    - body
+    - 14478
+    - 14478
+  label: 一〇一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-115
+    span:
+    - body
+    - 14676
+    - 14676
+  label: 一〇二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-116
+    span:
+    - body
+    - 14710
+    - 14710
+  label: 一〇三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-117
+    span:
+    - body
+    - 14897
+    - 14897
+  label: 一〇四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-118
+    span:
+    - body
+    - 14937
+    - 14937
+  label: 一〇五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-119
+    span:
+    - body
+    - 15036
+    - 15036
+  label: 一〇六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-120
+    span:
+    - body
+    - 15138
+    - 15138
+  label: 一〇七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-121
+    span:
+    - body
+    - 15239
+    - 15239
+  label: 一〇八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-122
+    span:
+    - body
+    - 15347
+    - 15347
+  label: 一〇九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-123
+    span:
+    - body
+    - 15449
+    - 15449
+  label: 一一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-124
+    span:
+    - body
+    - 15483
+    - 15483
+  label: 一一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-125
+    span:
+    - body
+    - 15586
+    - 15586
+  label: 一一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-126
+    span:
+    - body
+    - 15689
+    - 15689
+  label: 一一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-127
+    span:
+    - body
+    - 15730
+    - 15730
+  label: 一一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-128
+    span:
+    - body
+    - 15774
+    - 15774
+  label: 一一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-129
+    span:
+    - body
+    - 15876
+    - 15876
+  label: 一一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-130
+    span:
+    - body
+    - 15979
+    - 15979
+  label: 一一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-131
+    span:
+    - body
+    - 16021
+    - 16021
+  label: 一一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-132
+    span:
+    - body
+    - 16132
+    - 16132
+  label: 一一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-133
+    span:
+    - body
+    - 16235
+    - 16235
+  label: 一二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-134
+    span:
+    - body
+    - 16276
+    - 16276
+  label: 一二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-135
+    span:
+    - body
+    - 16379
+    - 16379
+  label: 一二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-136
+    span:
+    - body
+    - 16416
+    - 16416
+  label: 一二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-137
+    span:
+    - body
+    - 16519
+    - 16519
+  label: 一二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-138
+    span:
+    - body
+    - 16622
+    - 16622
+  label: 一二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-139
+    span:
+    - body
+    - 16659
+    - 16659
+  label: 一二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-140
+    span:
+    - body
+    - 16708
+    - 16708
+  label: 一二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-141
+    span:
+    - body
+    - 16740
+    - 16740
+  label: 一二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-142
+    span:
+    - body
+    - 16843
+    - 16843
+  label: 一二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-143
+    span:
+    - body
+    - 16945
+    - 16945
+  label: 一三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-144
+    span:
+    - body
+    - 16987
+    - 16987
+  label: 一三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-145
+    span:
+    - body
+    - 17096
+    - 17096
+  label: 一三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-146
+    span:
+    - body
+    - 17135
+    - 17135
+  label: 第三節　順逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-147
+    span:
+    - body
+    - 17140
+    - 17140
+  label: 一三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-148
+    span:
+    - body
+    - 17225
+    - 17225
+  label: 一三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-149
+    span:
+    - body
+    - 17273
+    - 17273
+  label: 一三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-150
+    span:
+    - body
+    - 17319
+    - 17319
+  label: 一三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-151
+    span:
+    - body
+    - 17377
+    - 17377
+  label: 一三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-152
+    span:
+    - body
+    - 17410
+    - 17410
+  label: 一三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-153
+    span:
+    - body
+    - 17467
+    - 17467
+  label: 一三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-154
+    span:
+    - body
+    - 17498
+    - 17498
+  label: 一四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-155
+    span:
+    - body
+    - 17554
+    - 17554
+  label: 一四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-156
+    span:
+    - body
+    - 17612
+    - 17612
+  label: 一四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-157
+    span:
+    - body
+    - 17670
+    - 17670
+  label: 一四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-158
+    span:
+    - body
+    - 17751
+    - 17751
+  label: 一四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-159
+    span:
+    - body
+    - 17816
+    - 17816
+  label: 一四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-160
+    span:
+    - body
+    - 17923
+    - 17923
+  label: 一四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-161
+    span:
+    - body
+    - 18012
+    - 18012
+  label: 一四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-162
+    span:
+    - body
+    - 18066
+    - 18066
+  label: 一四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-163
+    span:
+    - body
+    - 18168
+    - 18168
+  label: 一四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-164
+    span:
+    - body
+    - 18252
+    - 18252
+  label: 一五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-165
+    span:
+    - body
+    - 18305
+    - 18305
+  label: 一五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-166
+    span:
+    - body
+    - 18345
+    - 18345
+  label: 一五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-167
+    span:
+    - body
+    - 18394
+    - 18394
+  label: 一五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-168
+    span:
+    - body
+    - 18439
+    - 18439
+  label: 一五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-169
+    span:
+    - body
+    - 18487
+    - 18487
+  label: 一五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-170
+    span:
+    - body
+    - 18533
+    - 18533
+  label: 一五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-171
+    span:
+    - body
+    - 18635
+    - 18635
+  label: 一五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-172
+    span:
+    - body
+    - 18719
+    - 18719
+  label: 一五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-173
+    span:
+    - body
+    - 18768
+    - 18768
+  label: 一五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-174
+    span:
+    - body
+    - 18858
+    - 18858
+  label: 一六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-175
+    span:
+    - body
+    - 18934
+    - 18934
+  label: 一六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-176
+    span:
+    - body
+    - 18976
+    - 18976
+  label: 一六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-177
+    span:
+    - body
+    - 19016
+    - 19016
+  label: 一六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-178
+    span:
+    - body
+    - 19096
+    - 19096
+  label: 一六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-179
+    span:
+    - body
+    - 19198
+    - 19198
+  label: 一六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-180
+    span:
+    - body
+    - 19286
+    - 19286
+  label: 一六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-181
+    span:
+    - body
+    - 19343
+    - 19343
+  label: 一六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-182
+    span:
+    - body
+    - 19445
+    - 19445
+  label: 一六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-183
+    span:
+    - body
+    - 19533
+    - 19533
+  label: 一六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-184
+    span:
+    - body
+    - 19590
+    - 19590
+  label: 一七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-185
+    span:
+    - body
+    - 19683
+    - 19683
+  label: 一七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-186
+    span:
+    - body
+    - 19772
+    - 19772
+  label: 一七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-187
+    span:
+    - body
+    - 19830
+    - 19830
+  label: 一七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-188
+    span:
+    - body
+    - 19919
+    - 19919
+  label: 一七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-189
+    span:
+    - body
+    - 20007
+    - 20007
+  label: 一七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-190
+    span:
+    - body
+    - 20064
+    - 20064
+  label: 一七六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-191
+    span:
+    - body
+    - 20122
+    - 20122
+  label: 一七七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-192
+    span:
+    - body
+    - 20173
+    - 20173
+  label: 一七八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-193
+    span:
+    - body
+    - 20267
+    - 20267
+  label: 一七九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-194
+    span:
+    - body
+    - 20351
+    - 20351
+  label: 一八〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-195
+    span:
+    - body
+    - 20396
+    - 20396
+  label: 一八一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-196
+    span:
+    - body
+    - 20435
+    - 20435
+  label: 一八二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-197
+    span:
+    - body
+    - 20497
+    - 20497
+  label: 一八三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-198
+    span:
+    - body
+    - 20534
+    - 20534
+  label: 一八四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-199
+    span:
+    - body
+    - 20566
+    - 20566
+  label: 一八五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-200
+    span:
+    - body
+    - 20603
+    - 20603
+  label: 一八六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-201
+    span:
+    - body
+    - 20709
+    - 20709
+  label: 一八七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-202
+    span:
+    - body
+    - 20797
+    - 20797
+  label: 一八八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-203
+    span:
+    - body
+    - 20854
+    - 20854
+  label: 一八九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-204
+    span:
+    - body
+    - 20924
+    - 20924
+  label: 一九〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-205
+    span:
+    - body
+    - 21030
+    - 21030
+  label: 一九一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-206
+    span:
+    - body
+    - 21126
+    - 21126
+  label: 第四節　逆順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-207
+    span:
+    - body
+    - 21131
+    - 21131
+  label: 一九二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-208
+    span:
+    - body
+    - 21222
+    - 21222
+  label: 一九三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-209
+    span:
+    - body
+    - 21278
+    - 21278
+  label: 一九四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-210
+    span:
+    - body
+    - 21349
+    - 21349
+  label: 一九五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-211
+    span:
+    - body
+    - 21439
+    - 21439
+  label: 一九六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-212
+    span:
+    - body
+    - 21513
+    - 21513
+  label: 一九七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-213
+    span:
+    - body
+    - 21613
+    - 21613
+  label: 一九八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-214
+    span:
+    - body
+    - 21675
+    - 21675
+  label: 一九九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-215
+    span:
+    - body
+    - 21736
+    - 21736
+  label: 二〇〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-216
+    span:
+    - body
+    - 21829
+    - 21829
+  label: 二〇一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-217
+    span:
+    - body
+    - 21924
+    - 21924
+  label: 二〇二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-218
+    span:
+    - body
+    - 21985
+    - 21985
+  label: 二〇三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-219
+    span:
+    - body
+    - 22075
+    - 22075
+  label: 二〇四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-220
+    span:
+    - body
+    - 22132
+    - 22132
+  label: 二〇五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-221
+    span:
+    - body
+    - 22226
+    - 22226
+  label: 二〇六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-222
+    span:
+    - body
+    - 22317
+    - 22317
+  label: 二〇七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-223
+    span:
+    - body
+    - 22378
+    - 22378
+  label: 二〇八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-224
+    span:
+    - body
+    - 22476
+    - 22476
+  label: 二〇九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-225
+    span:
+    - body
+    - 22571
+    - 22571
+  label: 二一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-226
+    span:
+    - body
+    - 22632
+    - 22632
+  label: 二一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-227
+    span:
+    - body
+    - 22727
+    - 22727
+  label: 二一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-228
+    span:
+    - body
+    - 22813
+    - 22813
+  label: 二一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-229
+    span:
+    - body
+    - 22875
+    - 22875
+  label: 二一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-230
+    span:
+    - body
+    - 22966
+    - 22966
+  label: 二一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-231
+    span:
+    - body
+    - 23051
+    - 23051
+  label: 二一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-232
+    span:
+    - body
+    - 23093
+    - 23093
+  label: 二一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-233
+    span:
+    - body
+    - 23188
+    - 23188
+  label: 二一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-234
+    span:
+    - body
+    - 23280
+    - 23280
+  label: 二一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-235
+    span:
+    - body
+    - 23338
+    - 23338
+  label: 二二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-236
+    span:
+    - body
+    - 23374
+    - 23374
+  label: 二二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-237
+    span:
+    - body
+    - 23411
+    - 23411
+  label: 二二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-238
+    span:
+    - body
+    - 23494
+    - 23494
+  label: 二二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-239
+    span:
+    - body
+    - 23586
+    - 23586
+  label: 二二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-240
+    span:
+    - body
+    - 23647
+    - 23647
+  label: 二二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-241
+    span:
+    - body
+    - 23709
+    - 23709
+  label: 二二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-242
+    span:
+    - body
+    - 23767
+    - 23767
+  label: 二二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-243
+    span:
+    - body
+    - 23858
+    - 23858
+  label: 二二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-244
+    span:
+    - body
+    - 23941
+    - 23941
+  label: 二二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-245
+    span:
+    - body
+    - 23991
+    - 23991
+  label: 二三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-246
+    span:
+    - body
+    - 24060
+    - 24060
+  label: 二三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-247
+    span:
+    - body
+    - 24115
+    - 24115
+  label: 二三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-248
+    span:
+    - body
+    - 24187
+    - 24187
+  label: 二三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-249
+    span:
+    - body
+    - 24224
+    - 24224
+  label: 二三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-250
+    span:
+    - body
+    - 24265
+    - 24265
+  label: 二三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-251
+    span:
+    - body
+    - 24329
+    - 24329
+  label: 第二章　俱生分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-252
+    span:
+    - body
+    - 24335
+    - 24335
+  label: 第一節　順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-253
+    span:
+    - body
+    - 24339
+    - 24339
+  label: 二三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-254
+    span:
+    - body
+    - 24469
+    - 24469
+  label: 二三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-255
+    span:
+    - body
+    - 24603
+    - 24603
+  label: 二三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-256
+    span:
+    - body
+    - 24768
+    - 24768
+  label: 二三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-257
+    span:
+    - body
+    - 24848
+    - 24848
+  label: 二四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-258
+    span:
+    - body
+    - 24946
+    - 24946
+  label: 第二節　逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-259
+    span:
+    - body
+    - 24950
+    - 24950
+  label: 二四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-260
+    span:
+    - body
+    - 24997
+    - 24997
+  label: 二四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-261
+    span:
+    - body
+    - 25188
+    - 25188
+  label: 二四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-262
+    span:
+    - body
+    - 25291
+    - 25291
+  label: 第三節　順逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-263
+    span:
+    - body
+    - 25296
+    - 25296
+  label: 二四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-264
+    span:
+    - body
+    - 25381
+    - 25381
+  label: 第四節　逆順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-265
+    span:
+    - body
+    - 25386
+    - 25386
+  label: 二四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-266
+    span:
+    - body
+    - 25492
+    - 25492
+  label: 第三章　緣依分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-267
+    span:
+    - body
+    - 25498
+    - 25498
+  label: 第一節　順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-268
+    span:
+    - body
+    - 25502
+    - 25502
+  label: 二四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-269
+    span:
+    - body
+    - 25631
+    - 25631
+  label: 二四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-270
+    span:
+    - body
+    - 25764
+    - 25764
+  label: 二四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-271
+    span:
+    - body
+    - 26082
+    - 26082
+  label: 二四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-272
+    span:
+    - body
+    - 26239
+    - 26239
+  label: 二五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-273
+    span:
+    - body
+    - 26401
+    - 26401
+  label: 二五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-274
+    span:
+    - body
+    - 26444
+    - 26444
+  label: 二五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-275
+    span:
+    - body
+    - 26644
+    - 26644
+  label: 二五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-276
+    span:
+    - body
+    - 26699
+    - 26699
+  label: 二五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-277
+    span:
+    - body
+    - 26745
+    - 26745
+  label: 二五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-278
+    span:
+    - body
+    - 26794
+    - 26794
+  label: 二五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-279
+    span:
+    - body
+    - 26960
+    - 26960
+  label: 二五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-280
+    span:
+    - body
+    - 26990
+    - 26990
+  label: 二五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-281
+    span:
+    - body
+    - 27183
+    - 27183
+  label: 二五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-282
+    span:
+    - body
+    - 27459
+    - 27459
+  label: 二六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-283
+    span:
+    - body
+    - 27492
+    - 27492
+  label: 二六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-284
+    span:
+    - body
+    - 27524
+    - 27524
+  label: 二六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-285
+    span:
+    - body
+    - 27881
+    - 27881
+  label: 二六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-286
+    span:
+    - body
+    - 28100
+    - 28100
+  label: 二六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-287
+    span:
+    - body
+    - 28383
+    - 28383
+  label: 二六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-288
+    span:
+    - body
+    - 28456
+    - 28456
+  label: 二六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-289
+    span:
+    - body
+    - 28571
+    - 28571
+  label: 二六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-290
+    span:
+    - body
+    - 28647
+    - 28647
+  label: 二六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-291
+    span:
+    - body
+    - 28683
+    - 28683
+  label: 二六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-292
+    span:
+    - body
+    - 28704
+    - 28704
+  label: 二七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-293
+    span:
+    - body
+    - 29865
+    - 29865
+  label: 二七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-294
+    span:
+    - body
+    - 29917
+    - 29917
+  label: 二七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-295
+    span:
+    - body
+    - 30020
+    - 30020
+  label: 二七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-296
+    span:
+    - body
+    - 30059
+    - 30059
+  label: 二七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-297
+    span:
+    - body
+    - 30088
+    - 30088
+  label: 二七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-298
+    span:
+    - body
+    - 30140
+    - 30140
+  label: 二七六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-299
+    span:
+    - body
+    - 30167
+    - 30167
+  label: 二七七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-300
+    span:
+    - body
+    - 30195
+    - 30195
+  label: 二七八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-301
+    span:
+    - body
+    - 30226
+    - 30226
+  label: 二七九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-302
+    span:
+    - body
+    - 30256
+    - 30256
+  label: 二八〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-303
+    span:
+    - body
+    - 30396
+    - 30396
+  label: 二八一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-304
+    span:
+    - body
+    - 30492
+    - 30492
+  label: 二八二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-305
+    span:
+    - body
+    - 30551
+    - 30551
+  label: 第二節　逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-306
+    span:
+    - body
+    - 30555
+    - 30555
+  label: 二八三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-307
+    span:
+    - body
+    - 30893
+    - 30893
+  label: 二八四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-308
+    span:
+    - body
+    - 30937
+    - 30937
+  label: 二八五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-309
+    span:
+    - body
+    - 31096
+    - 31096
+  label: 二八六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-310
+    span:
+    - body
+    - 31148
+    - 31148
+  label: 二八七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-311
+    span:
+    - body
+    - 31209
+    - 31209
+  label: 二八八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-312
+    span:
+    - body
+    - 31449
+    - 31449
+  label: 二八九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-313
+    span:
+    - body
+    - 31649
+    - 31649
+  label: 二九〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-314
+    span:
+    - body
+    - 31823
+    - 31823
+  label: 二九一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-315
+    span:
+    - body
+    - 31927
+    - 31927
+  label: 二九二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-316
+    span:
+    - body
+    - 32030
+    - 32030
+  label: 二九三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-317
+    span:
+    - body
+    - 32074
+    - 32074
+  label: 二九四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-318
+    span:
+    - body
+    - 32177
+    - 32177
+  label: 二九五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-319
+    span:
+    - body
+    - 32200
+    - 32200
+  label: 二九六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-320
+    span:
+    - body
+    - 32305
+    - 32305
+  label: 二九七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-321
+    span:
+    - body
+    - 32408
+    - 32408
+  label: 二九八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-322
+    span:
+    - body
+    - 32461
+    - 32461
+  label: 二九九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-323
+    span:
+    - body
+    - 32564
+    - 32564
+  label: 三〇〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-324
+    span:
+    - body
+    - 32694
+    - 32694
+  label: 三〇一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-325
+    span:
+    - body
+    - 32807
+    - 32807
+  label: 三〇二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-326
+    span:
+    - body
+    - 32938
+    - 32938
+  label: 三〇三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-327
+    span:
+    - body
+    - 33064
+    - 33064
+  label: 三〇四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-328
+    span:
+    - body
+    - 33169
+    - 33169
+  label: 三〇五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-329
+    span:
+    - body
+    - 33300
+    - 33300
+  label: 三〇六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-330
+    span:
+    - body
+    - 33366
+    - 33366
+  label: 三〇七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-331
+    span:
+    - body
+    - 33468
+    - 33468
+  label: 三〇八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-332
+    span:
+    - body
+    - 33607
+    - 33607
+  label: 第三節　順逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-333
+    span:
+    - body
+    - 33612
+    - 33612
+  label: 三〇九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-334
+    span:
+    - body
+    - 33699
+    - 33699
+  label: 三一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-335
+    span:
+    - body
+    - 33746
+    - 33746
+  label: 三一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-336
+    span:
+    - body
+    - 33804
+    - 33804
+  label: 三一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-337
+    span:
+    - body
+    - 33839
+    - 33839
+  label: 三一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-338
+    span:
+    - body
+    - 33898
+    - 33898
+  label: 三一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-339
+    span:
+    - body
+    - 33932
+    - 33932
+  label: 三一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-340
+    span:
+    - body
+    - 33973
+    - 33973
+  label: 三一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-341
+    span:
+    - body
+    - 34031
+    - 34031
+  label: 三一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-342
+    span:
+    - body
+    - 34086
+    - 34086
+  label: 三一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-343
+    span:
+    - body
+    - 34205
+    - 34205
+  label: 三一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-344
+    span:
+    - body
+    - 34316
+    - 34316
+  label: 三二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-345
+    span:
+    - body
+    - 34376
+    - 34376
+  label: 三二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-346
+    span:
+    - body
+    - 34473
+    - 34473
+  label: 三二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-347
+    span:
+    - body
+    - 34576
+    - 34576
+  label: 三二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-348
+    span:
+    - body
+    - 34617
+    - 34617
+  label: 三二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-349
+    span:
+    - body
+    - 34678
+    - 34678
+  label: 三二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-350
+    span:
+    - body
+    - 34726
+    - 34726
+  label: 三二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-351
+    span:
+    - body
+    - 34769
+    - 34769
+  label: 三二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-352
+    span:
+    - body
+    - 34833
+    - 34833
+  label: 三二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-353
+    span:
+    - body
+    - 34939
+    - 34939
+  label: 三二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-354
+    span:
+    - body
+    - 34990
+    - 34990
+  label: 三三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-355
+    span:
+    - body
+    - 35079
+    - 35079
+  label: 三三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-356
+    span:
+    - body
+    - 35159
+    - 35159
+  label: 三三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-357
+    span:
+    - body
+    - 35234
+    - 35234
+  label: 三三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-358
+    span:
+    - body
+    - 35340
+    - 35340
+  label: 三三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-359
+    span:
+    - body
+    - 35387
+    - 35387
+  label: 三三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-360
+    span:
+    - body
+    - 35458
+    - 35458
+  label: 三三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-361
+    span:
+    - body
+    - 35521
+    - 35521
+  label: 三三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-362
+    span:
+    - body
+    - 35591
+    - 35591
+  label: 三三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-363
+    span:
+    - body
+    - 35689
+    - 35689
+  label: 三三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-364
+    span:
+    - body
+    - 35777
+    - 35777
+  label: 三四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-365
+    span:
+    - body
+    - 35822
+    - 35822
+  label: 三四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-366
+    span:
+    - body
+    - 35861
+    - 35861
+  label: 三四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-367
+    span:
+    - body
+    - 35901
+    - 35901
+  label: 三四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-368
+    span:
+    - body
+    - 35937
+    - 35937
+  label: 三四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-369
+    span:
+    - body
+    - 35976
+    - 35976
+  label: 三四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-370
+    span:
+    - body
+    - 36019
+    - 36019
+  label: 三四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-371
+    span:
+    - body
+    - 36051
+    - 36051
+  label: 第四節　逆順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-372
+    span:
+    - body
+    - 36056
+    - 36056
+  label: 三四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-373
+    span:
+    - body
+    - 36147
+    - 36147
+  label: 三四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-374
+    span:
+    - body
+    - 36203
+    - 36203
+  label: 三四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-375
+    span:
+    - body
+    - 36272
+    - 36272
+  label: 三五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-376
+    span:
+    - body
+    - 36341
+    - 36341
+  label: 三五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-377
+    span:
+    - body
+    - 36386
+    - 36386
+  label: 三五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-378
+    span:
+    - body
+    - 36435
+    - 36435
+  label: 三五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-379
+    span:
+    - body
+    - 36497
+    - 36497
+  label: 三五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-380
+    span:
+    - body
+    - 36555
+    - 36555
+  label: 三五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-381
+    span:
+    - body
+    - 36661
+    - 36661
+  label: 三五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-382
+    span:
+    - body
+    - 36781
+    - 36781
+  label: 三五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-383
+    span:
+    - body
+    - 36812
+    - 36812
+  label: 三五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-384
+    span:
+    - body
+    - 36907
+    - 36907
+  label: 三五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-385
+    span:
+    - body
+    - 37025
+    - 37025
+  label: 三六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-386
+    span:
+    - body
+    - 37135
+    - 37135
+  label: 三六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-387
+    span:
+    - body
+    - 37254
+    - 37254
+  label: 三六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-388
+    span:
+    - body
+    - 37361
+    - 37361
+  label: 三六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-389
+    span:
+    - body
+    - 37479
+    - 37479
+  label: 三六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-390
+    span:
+    - body
+    - 37570
+    - 37570
+  label: 三六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-391
+    span:
+    - body
+    - 37655
+    - 37655
+  label: 三六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-392
+    span:
+    - body
+    - 37697
+    - 37697
+  label: 三六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-393
+    span:
+    - body
+    - 37804
+    - 37804
+  label: 三六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-394
+    span:
+    - body
+    - 37896
+    - 37896
+  label: 三六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-395
+    span:
+    - body
+    - 37954
+    - 37954
+  label: 三七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-396
+    span:
+    - body
+    - 37990
+    - 37990
+  label: 三七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-397
+    span:
+    - body
+    - 38027
+    - 38027
+  label: 三七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-398
+    span:
+    - body
+    - 38108
+    - 38108
+  label: 三七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-399
+    span:
+    - body
+    - 38155
+    - 38155
+  label: 三七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-400
+    span:
+    - body
+    - 38243
+    - 38243
+  label: 三七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-401
+    span:
+    - body
+    - 38304
+    - 38304
+  label: 三七六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-402
+    span:
+    - body
+    - 38388
+    - 38388
+  label: 三七七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-403
+    span:
+    - body
+    - 38479
+    - 38479
+  label: 三七八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-404
+    span:
+    - body
+    - 38563
+    - 38563
+  label: 三七九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-405
+    span:
+    - body
+    - 38628
+    - 38628
+  label: 第四章　依止分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-406
+    span:
+    - body
+    - 38634
+    - 38634
+  label: 第一節　順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-407
+    span:
+    - body
+    - 38638
+    - 38638
+  label: 三八〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-408
+    span:
+    - body
+    - 38758
+    - 38758
+  label: 三八一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-409
+    span:
+    - body
+    - 38866
+    - 38866
+  label: 三八二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-410
+    span:
+    - body
+    - 39161
+    - 39161
+  label: 三八三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-411
+    span:
+    - body
+    - 39427
+    - 39427
+  label: 三八四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-412
+    span:
+    - body
+    - 39530
+    - 39530
+  label: 第二節　逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-413
+    span:
+    - body
+    - 39534
+    - 39534
+  label: 三八五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-414
+    span:
+    - body
+    - 39819
+    - 39819
+  label: 三八六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-415
+    span:
+    - body
+    - 39865
+    - 39865
+  label: 三八七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-416
+    span:
+    - body
+    - 39969
+    - 39969
+  label: 第三節　順逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-417
+    span:
+    - body
+    - 39974
+    - 39974
+  label: 三八八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-418
+    span:
+    - body
+    - 40063
+    - 40063
+  label: 第四節　逆順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-419
+    span:
+    - body
+    - 40068
+    - 40068
+  label: 三八九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-420
+    span:
+    - body
+    - 40174
+    - 40174
+  label: 第五章　相雜分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-421
+    span:
+    - body
+    - 40180
+    - 40180
+  label: 第一節　順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-422
+    span:
+    - body
+    - 40184
+    - 40184
+  label: 三九〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-423
+    span:
+    - body
+    - 40338
+    - 40338
+  label: 三九一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-424
+    span:
+    - body
+    - 40404
+    - 40404
+  label: 三九二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-425
+    span:
+    - body
+    - 40551
+    - 40551
+  label: 三九三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-426
+    span:
+    - body
+    - 40593
+    - 40593
+  label: 三九四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-427
+    span:
+    - body
+    - 40646
+    - 40646
+  label: 三九五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-428
+    span:
+    - body
+    - 40683
+    - 40683
+  label: 三九六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-429
+    span:
+    - body
+    - 40761
+    - 40761
+  label: 三九七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-430
+    span:
+    - body
+    - 40792
+    - 40792
+  label: 三九八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-431
+    span:
+    - body
+    - 40896
+    - 40896
+  label: 三九九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-432
+    span:
+    - body
+    - 40986
+    - 40986
+  label: 四〇〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-433
+    span:
+    - body
+    - 41074
+    - 41074
+  label: 第二節　逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-434
+    span:
+    - body
+    - 41078
+    - 41078
+  label: 四〇一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-435
+    span:
+    - body
+    - 41201
+    - 41201
+  label: 四〇二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-436
+    span:
+    - body
+    - 41250
+    - 41250
+  label: 四〇三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-437
+    span:
+    - body
+    - 41293
+    - 41293
+  label: 四〇四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-438
+    span:
+    - body
+    - 41372
+    - 41372
+  label: 四〇五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-439
+    span:
+    - body
+    - 41439
+    - 41439
+  label: 四〇六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-440
+    span:
+    - body
+    - 41478
+    - 41478
+  label: 四〇七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-441
+    span:
+    - body
+    - 41533
+    - 41533
+  label: 四〇八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-442
+    span:
+    - body
+    - 41665
+    - 41665
+  label: 四〇九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-443
+    span:
+    - body
+    - 41715
+    - 41715
+  label: 四一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-444
+    span:
+    - body
+    - 41768
+    - 41768
+  label: 四一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-445
+    span:
+    - body
+    - 41822
+    - 41822
+  label: 四一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-446
+    span:
+    - body
+    - 41875
+    - 41875
+  label: 四一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-447
+    span:
+    - body
+    - 41921
+    - 41921
+  label: 四一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-448
+    span:
+    - body
+    - 41966
+    - 41966
+  label: 四一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-449
+    span:
+    - body
+    - 41995
+    - 41995
+  label: 四一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-450
+    span:
+    - body
+    - 42049
+    - 42049
+  label: 四一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-451
+    span:
+    - body
+    - 42103
+    - 42103
+  label: 四一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-452
+    span:
+    - body
+    - 42152
+    - 42152
+  label: 四一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-453
+    span:
+    - body
+    - 42203
+    - 42203
+  label: 四二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-454
+    span:
+    - body
+    - 42268
+    - 42268
+  label: 四二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-455
+    span:
+    - body
+    - 42324
+    - 42324
+  label: 四二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-456
+    span:
+    - body
+    - 42373
+    - 42373
+  label: 四二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-457
+    span:
+    - body
+    - 42424
+    - 42424
+  label: 四二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-458
+    span:
+    - body
+    - 42473
+    - 42473
+  label: 四二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-459
+    span:
+    - body
+    - 42518
+    - 42518
+  label: 四二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-460
+    span:
+    - body
+    - 42552
+    - 42552
+  label: 四二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-461
+    span:
+    - body
+    - 42581
+    - 42581
+  label: 四二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-462
+    span:
+    - body
+    - 42637
+    - 42637
+  label: 四二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-463
+    span:
+    - body
+    - 42686
+    - 42686
+  label: 四三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-464
+    span:
+    - body
+    - 42734
+    - 42734
+  label: 四三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-465
+    span:
+    - body
+    - 42775
+    - 42775
+  label: 第三節　順逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-466
+    span:
+    - body
+    - 42780
+    - 42780
+  label: 四三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-467
+    span:
+    - body
+    - 42824
+    - 42824
+  label: 四三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-468
+    span:
+    - body
+    - 42872
+    - 42872
+  label: 四三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-469
+    span:
+    - body
+    - 42918
+    - 42918
+  label: 四三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-470
+    span:
+    - body
+    - 42976
+    - 42976
+  label: 四三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-471
+    span:
+    - body
+    - 43011
+    - 43011
+  label: 四三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-472
+    span:
+    - body
+    - 43050
+    - 43050
+  label: 四三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-473
+    span:
+    - body
+    - 43083
+    - 43083
+  label: 四三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-474
+    span:
+    - body
+    - 43122
+    - 43122
+  label: 四四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-475
+    span:
+    - body
+    - 43194
+    - 43194
+  label: 四四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-476
+    span:
+    - body
+    - 43279
+    - 43279
+  label: 四四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-477
+    span:
+    - body
+    - 43326
+    - 43326
+  label: 四四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-478
+    span:
+    - body
+    - 43367
+    - 43367
+  label: 四四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-479
+    span:
+    - body
+    - 43414
+    - 43414
+  label: 四四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-480
+    span:
+    - body
+    - 43459
+    - 43459
+  label: 四四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-481
+    span:
+    - body
+    - 43526
+    - 43526
+  label: 四四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-482
+    span:
+    - body
+    - 43590
+    - 43590
+  label: 四四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-483
+    span:
+    - body
+    - 43661
+    - 43661
+  label: 四四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-484
+    span:
+    - body
+    - 43732
+    - 43732
+  label: 四五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-485
+    span:
+    - body
+    - 43801
+    - 43801
+  label: 四五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-486
+    span:
+    - body
+    - 43863
+    - 43863
+  label: 四五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-487
+    span:
+    - body
+    - 43936
+    - 43936
+  label: 四五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-488
+    span:
+    - body
+    - 43989
+    - 43989
+  label: 四五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-489
+    span:
+    - body
+    - 44032
+    - 44032
+  label: 四五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-490
+    span:
+    - body
+    - 44189
+    - 44189
+  label: 四五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-491
+    span:
+    - body
+    - 44213
+    - 44213
+  label: 第四節　逆順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-492
+    span:
+    - body
+    - 44218
+    - 44218
+  label: 四五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-493
+    span:
+    - body
+    - 44309
+    - 44309
+  label: 四五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-494
+    span:
+    - body
+    - 44336
+    - 44336
+  label: 四五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-495
+    span:
+    - body
+    - 44432
+    - 44432
+  label: 四六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-496
+    span:
+    - body
+    - 44521
+    - 44521
+  label: 四六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-497
+    span:
+    - body
+    - 44635
+    - 44635
+  label: 四六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-498
+    span:
+    - body
+    - 44697
+    - 44697
+  label: 四六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-499
+    span:
+    - body
+    - 44780
+    - 44780
+  label: 四六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-500
+    span:
+    - body
+    - 44871
+    - 44871
+  label: 四六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-501
+    span:
+    - body
+    - 44956
+    - 44956
+  label: 四六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-502
+    span:
+    - body
+    - 45046
+    - 45046
+  label: 四六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-503
+    span:
+    - body
+    - 45171
+    - 45171
+  label: 四六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-504
+    span:
+    - body
+    - 45252
+    - 45252
+  label: 四六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-505
+    span:
+    - body
+    - 45352
+    - 45352
+  label: 四七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-506
+    span:
+    - body
+    - 45439
+    - 45439
+  label: 四七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-507
+    span:
+    - body
+    - 45541
+    - 45541
+  label: 四七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-508
+    span:
+    - body
+    - 45632
+    - 45632
+  label: 四七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-509
+    span:
+    - body
+    - 45716
+    - 45716
+  label: 四七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-510
+    span:
+    - body
+    - 45833
+    - 45833
+  label: 第六章　相應分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-511
+    span:
+    - body
+    - 45839
+    - 45839
+  label: 第一節　順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-512
+    span:
+    - body
+    - 45843
+    - 45843
+  label: 四七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-513
+    span:
+    - body
+    - 45889
+    - 45889
+  label: 四七六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-514
+    span:
+    - body
+    - 45934
+    - 45934
+  label: 四七七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-515
+    span:
+    - body
+    - 46020
+    - 46020
+  label: 四七八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-516
+    span:
+    - body
+    - 46111
+    - 46111
+  label: 第二節　逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-517
+    span:
+    - body
+    - 46115
+    - 46115
+  label: 四七九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-518
+    span:
+    - body
+    - 46162
+    - 46162
+  label: 四八〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-519
+    span:
+    - body
+    - 46255
+    - 46255
+  label: 四八一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-520
+    span:
+    - body
+    - 46306
+    - 46306
+  label: 第三節　順逆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-521
+    span:
+    - body
+    - 46311
+    - 46311
+  label: 四八二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-522
+    span:
+    - body
+    - 46355
+    - 46355
+  label: 第四節　逆順
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-523
+    span:
+    - body
+    - 46360
+    - 46360
+  label: 四八三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-524
+    span:
+    - body
+    - 46466
+    - 46466
+  label: 第七章　問分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-525
+    span:
+    - body
+    - 46471
+    - 46471
+  label: 第一節　問分分別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-526
+    span:
+    - body
+    - 46478
+    - 46478
+  label: 〔一〕因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-527
+    span:
+    - body
+    - 46481
+    - 46481
+  label: 四八四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-528
+    span:
+    - body
+    - 46584
+    - 46584
+  label: 四八五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-529
+    span:
+    - body
+    - 46692
+    - 46692
+  label: 四八六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-530
+    span:
+    - body
+    - 46768
+    - 46768
+  label: 〔二〕所緣緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-531
+    span:
+    - body
+    - 46772
+    - 46772
+  label: 四八七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-532
+    span:
+    - body
+    - 46951
+    - 46951
+  label: 四八八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-533
+    span:
+    - body
+    - 47061
+    - 47061
+  label: 四八九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-534
+    span:
+    - body
+    - 47260
+    - 47260
+  label: 四九〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-535
+    span:
+    - body
+    - 47365
+    - 47365
+  label: 四九一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-536
+    span:
+    - body
+    - 47471
+    - 47471
+  label: 四九二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-537
+    span:
+    - body
+    - 47630
+    - 47630
+  label: 四九三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-538
+    span:
+    - body
+    - 47874
+    - 47874
+  label: 四九四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-539
+    span:
+    - body
+    - 48030
+    - 48030
+  label: 四九五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-540
+    span:
+    - body
+    - 48126
+    - 48126
+  label: 〔三〕增上緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-541
+    span:
+    - body
+    - 48130
+    - 48130
+  label: 四九六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-542
+    span:
+    - body
+    - 48245
+    - 48245
+  label: 四九七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-543
+    span:
+    - body
+    - 48331
+    - 48331
+  label: 四九八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-544
+    span:
+    - body
+    - 48444
+    - 48444
+  label: 四九九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-545
+    span:
+    - body
+    - 48531
+    - 48531
+  label: 五〇〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-546
+    span:
+    - body
+    - 48571
+    - 48571
+  label: 五〇一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-547
+    span:
+    - body
+    - 48621
+    - 48621
+  label: 五〇二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-548
+    span:
+    - body
+    - 48720
+    - 48720
+  label: 五〇三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-549
+    span:
+    - body
+    - 48778
+    - 48778
+  label: 五〇四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-550
+    span:
+    - body
+    - 48865
+    - 48865
+  label: 〔四〕無間緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-551
+    span:
+    - body
+    - 48869
+    - 48869
+  label: 五〇五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-552
+    span:
+    - body
+    - 48935
+    - 48935
+  label: 五〇六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-553
+    span:
+    - body
+    - 48998
+    - 48998
+  label: 五〇七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-554
+    span:
+    - body
+    - 49038
+    - 49038
+  label: 五〇八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-555
+    span:
+    - body
+    - 49069
+    - 49069
+  label: 五〇九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-556
+    span:
+    - body
+    - 49173
+    - 49173
+  label: 五一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-557
+    span:
+    - body
+    - 49205
+    - 49205
+  label: 五一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-558
+    span:
+    - body
+    - 49240
+    - 49240
+  label: 〔五〕等無間緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-559
+    span:
+    - body
+    - 49245
+    - 49245
+  label: 五一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-560
+    span:
+    - body
+    - 49315
+    - 49315
+  label: 五一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-561
+    span:
+    - body
+    - 49382
+    - 49382
+  label: 五一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-562
+    span:
+    - body
+    - 49426
+    - 49426
+  label: 五一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-563
+    span:
+    - body
+    - 49460
+    - 49460
+  label: 五一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-564
+    span:
+    - body
+    - 49567
+    - 49567
+  label: 五一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-565
+    span:
+    - body
+    - 49602
+    - 49602
+  label: 五一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-566
+    span:
+    - body
+    - 49639
+    - 49639
+  label: 〔六〕俱生緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-567
+    span:
+    - body
+    - 49643
+    - 49643
+  label: 五一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-568
+    span:
+    - body
+    - 49700
+    - 49700
+  label: 五二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-569
+    span:
+    - body
+    - 49735
+    - 49735
+  label: 五二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-570
+    span:
+    - body
+    - 49813
+    - 49813
+  label: 五二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-571
+    span:
+    - body
+    - 49874
+    - 49874
+  label: 五二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-572
+    span:
+    - body
+    - 49912
+    - 49912
+  label: 五二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-573
+    span:
+    - body
+    - 49994
+    - 49994
+  label: 五二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-574
+    span:
+    - body
+    - 50498
+    - 50498
+  label: 五二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-575
+    span:
+    - body
+    - 50541
+    - 50541
+  label: 五二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-576
+    span:
+    - body
+    - 50586
+    - 50586
+  label: 〔七〕相互緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-577
+    span:
+    - body
+    - 50590
+    - 50590
+  label: 五二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-578
+    span:
+    - body
+    - 50648
+    - 50648
+  label: 五二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-579
+    span:
+    - body
+    - 50709
+    - 50709
+  label: 五三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-580
+    span:
+    - body
+    - 50964
+    - 50964
+  label: 〔八〕依止緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-581
+    span:
+    - body
+    - 50968
+    - 50968
+  label: 五三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-582
+    span:
+    - body
+    - 51026
+    - 51026
+  label: 五三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-583
+    span:
+    - body
+    - 51062
+    - 51062
+  label: 五三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-584
+    span:
+    - body
+    - 51141
+    - 51141
+  label: 五三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-585
+    span:
+    - body
+    - 51202
+    - 51202
+  label: 五三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-586
+    span:
+    - body
+    - 51240
+    - 51240
+  label: 五三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-587
+    span:
+    - body
+    - 51323
+    - 51323
+  label: 五三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-588
+    span:
+    - body
+    - 51709
+    - 51709
+  label: 五三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-589
+    span:
+    - body
+    - 51742
+    - 51742
+  label: 五三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-590
+    span:
+    - body
+    - 51777
+    - 51777
+  label: 五四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-591
+    span:
+    - body
+    - 51846
+    - 51846
+  label: 五四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-592
+    span:
+    - body
+    - 51889
+    - 51889
+  label: 五四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-593
+    span:
+    - body
+    - 51962
+    - 51962
+  label: 五四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-594
+    span:
+    - body
+    - 52007
+    - 52007
+  label: 〔九〕親依止緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-595
+    span:
+    - body
+    - 52012
+    - 52012
+  label: 五四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-596
+    span:
+    - body
+    - 52948
+    - 52948
+  label: 五四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-597
+    span:
+    - body
+    - 53107
+    - 53107
+  label: 五四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-598
+    span:
+    - body
+    - 53397
+    - 53397
+  label: 五四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-599
+    span:
+    - body
+    - 53626
+    - 53626
+  label: 五四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-600
+    span:
+    - body
+    - 53721
+    - 53721
+  label: 五四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-601
+    span:
+    - body
+    - 53800
+    - 53800
+  label: 五五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-602
+    span:
+    - body
+    - 53990
+    - 53990
+  label: 五五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-603
+    span:
+    - body
+    - 54262
+    - 54262
+  label: 五五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-604
+    span:
+    - body
+    - 54416
+    - 54416
+  label: 五五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-605
+    span:
+    - body
+    - 54832
+    - 54832
+  label: 五五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-606
+    span:
+    - body
+    - 55042
+    - 55042
+  label: 五五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-607
+    span:
+    - body
+    - 55308
+    - 55308
+  label: 〔一〇〕前生緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-608
+    span:
+    - body
+    - 55312
+    - 55312
+  label: 五五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-609
+    span:
+    - body
+    - 55501
+    - 55501
+  label: 五五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-610
+    span:
+    - body
+    - 55594
+    - 55594
+  label: 五五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-611
+    span:
+    - body
+    - 55716
+    - 55716
+  label: 〔一一〕後生緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-612
+    span:
+    - body
+    - 55721
+    - 55721
+  label: 五五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-613
+    span:
+    - body
+    - 55760
+    - 55760
+  label: 五六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-614
+    span:
+    - body
+    - 55800
+    - 55800
+  label: 五六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-615
+    span:
+    - body
+    - 55847
+    - 55847
+  label: 〔一二〕修習緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-616
+    span:
+    - body
+    - 55852
+    - 55852
+  label: 五六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-617
+    span:
+    - body
+    - 55903
+    - 55903
+  label: 五六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-618
+    span:
+    - body
+    - 55945
+    - 55945
+  label: 五六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-619
+    span:
+    - body
+    - 55991
+    - 55991
+  label: 〔一三〕業緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-620
+    span:
+    - body
+    - 55995
+    - 55995
+  label: 五六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-621
+    span:
+    - body
+    - 56026
+    - 56026
+  label: 五六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-622
+    span:
+    - body
+    - 56090
+    - 56090
+  label: 五六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-623
+    span:
+    - body
+    - 56130
+    - 56130
+  label: 五六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-624
+    span:
+    - body
+    - 56163
+    - 56163
+  label: 五六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-625
+    span:
+    - body
+    - 56229
+    - 56229
+  label: 五七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-626
+    span:
+    - body
+    - 56270
+    - 56270
+  label: 五七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-627
+    span:
+    - body
+    - 56352
+    - 56352
+  label: 〔一四〕異熟緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-628
+    span:
+    - body
+    - 56357
+    - 56357
+  label: 五七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-629
+    span:
+    - body
+    - 56514
+    - 56514
+  label: 〔一五〕食緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-630
+    span:
+    - body
+    - 56518
+    - 56518
+  label: 五七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-631
+    span:
+    - body
+    - 56551
+    - 56551
+  label: 五七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-632
+    span:
+    - body
+    - 56585
+    - 56585
+  label: 五七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-633
+    span:
+    - body
+    - 56626
+    - 56626
+  label: 五七六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-634
+    span:
+    - body
+    - 56661
+    - 56661
+  label: 五七七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-635
+    span:
+    - body
+    - 56697
+    - 56697
+  label: 五七八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-636
+    span:
+    - body
+    - 56741
+    - 56741
+  label: 五七九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-637
+    span:
+    - body
+    - 56828
+    - 56828
+  label: 〔一六〕根緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-638
+    span:
+    - body
+    - 56832
+    - 56832
+  label: 五八〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-639
+    span:
+    - body
+    - 56864
+    - 56864
+  label: 五八一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-640
+    span:
+    - body
+    - 56898
+    - 56898
+  label: 五八二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-641
+    span:
+    - body
+    - 56939
+    - 56939
+  label: 五八三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-642
+    span:
+    - body
+    - 56974
+    - 56974
+  label: 五八四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-643
+    span:
+    - body
+    - 57010
+    - 57010
+  label: 五八五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-644
+    span:
+    - body
+    - 57054
+    - 57054
+  label: 五八六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-645
+    span:
+    - body
+    - 57204
+    - 57204
+  label: 〔一七〕靜慮緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-646
+    span:
+    - body
+    - 57209
+    - 57209
+  label: 五八七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-647
+    span:
+    - body
+    - 57245
+    - 57245
+  label: 五八八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-648
+    span:
+    - body
+    - 57283
+    - 57283
+  label: 五八九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-649
+    span:
+    - body
+    - 57328
+    - 57328
+  label: 五九〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-650
+    span:
+    - body
+    - 57366
+    - 57366
+  label: 五九一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-651
+    span:
+    - body
+    - 57406
+    - 57406
+  label: 五九二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-652
+    span:
+    - body
+    - 57454
+    - 57454
+  label: 五九三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-653
+    span:
+    - body
+    - 57536
+    - 57536
+  label: 〔一八〕道緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-654
+    span:
+    - body
+    - 57540
+    - 57540
+  label: 五九四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-655
+    span:
+    - body
+    - 57574
+    - 57574
+  label: 五九五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-656
+    span:
+    - body
+    - 57609
+    - 57609
+  label: 五九六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-657
+    span:
+    - body
+    - 57652
+    - 57652
+  label: 五九七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-658
+    span:
+    - body
+    - 57689
+    - 57689
+  label: 五九八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-659
+    span:
+    - body
+    - 57726
+    - 57726
+  label: 五九九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-660
+    span:
+    - body
+    - 57771
+    - 57771
+  label: 六〇〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-661
+    span:
+    - body
+    - 57846
+    - 57846
+  label: 〔一九〕相應緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-662
+    span:
+    - body
+    - 57851
+    - 57851
+  label: 六〇一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-663
+    span:
+    - body
+    - 57908
+    - 57908
+  label: 六〇二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-664
+    span:
+    - body
+    - 57968
+    - 57968
+  label: 六〇三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-665
+    span:
+    - body
+    - 58082
+    - 58082
+  label: 〔二〇〕不相應緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-666
+    span:
+    - body
+    - 58087
+    - 58087
+  label: 六〇四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-667
+    span:
+    - body
+    - 58154
+    - 58154
+  label: 六〇五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-668
+    span:
+    - body
+    - 58224
+    - 58224
+  label: 六〇六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-669
+    span:
+    - body
+    - 58458
+    - 58458
+  label: 六〇七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-670
+    span:
+    - body
+    - 58494
+    - 58494
+  label: 六〇八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-671
+    span:
+    - body
+    - 58532
+    - 58532
+  label: 〔二一〕有緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-672
+    span:
+    - body
+    - 58536
+    - 58536
+  label: 六〇九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-673
+    span:
+    - body
+    - 58589
+    - 58589
+  label: 六一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-674
+    span:
+    - body
+    - 58649
+    - 58649
+  label: 六一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-675
+    span:
+    - body
+    - 58724
+    - 58724
+  label: 六一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-676
+    span:
+    - body
+    - 58781
+    - 58781
+  label: 六一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-677
+    span:
+    - body
+    - 58846
+    - 58846
+  label: 六一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-678
+    span:
+    - body
+    - 58924
+    - 58924
+  label: 六一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-679
+    span:
+    - body
+    - 59467
+    - 59467
+  label: 六一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-680
+    span:
+    - body
+    - 59561
+    - 59561
+  label: 六一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-681
+    span:
+    - body
+    - 59652
+    - 59652
+  label: 六一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-682
+    span:
+    - body
+    - 59712
+    - 59712
+  label: 六一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-683
+    span:
+    - body
+    - 59805
+    - 59805
+  label: 六二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-684
+    span:
+    - body
+    - 59879
+    - 59879
+  label: 六二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-685
+    span:
+    - body
+    - 59971
+    - 59971
+  label: 〔二二〕無有緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-686
+    span:
+    - body
+    - 59976
+    - 59976
+  label: 六二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-687
+    span:
+    - body
+    - 60023
+    - 60023
+  label: 〔二三〕去緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-688
+    span:
+    - body
+    - 60027
+    - 60027
+  label: 六二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-689
+    span:
+    - body
+    - 60072
+    - 60072
+  label: 〔二四〕不去緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-690
+    span:
+    - body
+    - 60077
+    - 60077
+  label: 六二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-691
+    span:
+    - body
+    - 60143
+    - 60143
+  label: 第二節　問分順〔答〕數
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-692
+    span:
+    - body
+    - 60151
+    - 60151
+  label: 〔一〕因根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-693
+    span:
+    - body
+    - 60154
+    - 60154
+  label: 六二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-694
+    span:
+    - body
+    - 60252
+    - 60252
+  label: 六二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-695
+    span:
+    - body
+    - 60307
+    - 60307
+  label: 六二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-696
+    span:
+    - body
+    - 60678
+    - 60678
+  label: 〔二〕所緣根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-697
+    span:
+    - body
+    - 60682
+    - 60682
+  label: 六二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-698
+    span:
+    - body
+    - 60721
+    - 60721
+  label: 六二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-699
+    span:
+    - body
+    - 60789
+    - 60789
+  label: 〔三〕增上根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-700
+    span:
+    - body
+    - 60793
+    - 60793
+  label: 六三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-701
+    span:
+    - body
+    - 60859
+    - 60859
+  label: 六三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-702
+    span:
+    - body
+    - 61318
+    - 61318
+  label: 〔四〕無間根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-703
+    span:
+    - body
+    - 61322
+    - 61322
+  label: 六三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-704
+    span:
+    - body
+    - 61356
+    - 61356
+  label: 六三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-705
+    span:
+    - body
+    - 61401
+    - 61401
+  label: 〔五〕等無間根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-706
+    span:
+    - body
+    - 61406
+    - 61406
+  label: 六三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-707
+    span:
+    - body
+    - 61440
+    - 61440
+  label: 六三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-708
+    span:
+    - body
+    - 61485
+    - 61485
+  label: 〔六〕俱生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-709
+    span:
+    - body
+    - 61489
+    - 61489
+  label: 六三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-710
+    span:
+    - body
+    - 61550
+    - 61550
+  label: 六三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-711
+    span:
+    - body
+    - 61681
+    - 61681
+  label: 〔七〕相互根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-712
+    span:
+    - body
+    - 61685
+    - 61685
+  label: 六三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-713
+    span:
+    - body
+    - 61746
+    - 61746
+  label: 六三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-714
+    span:
+    - body
+    - 61831
+    - 61831
+  label: 〔八〕依止根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-715
+    span:
+    - body
+    - 61835
+    - 61835
+  label: 六四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-716
+    span:
+    - body
+    - 61910
+    - 61910
+  label: 六四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-717
+    span:
+    - body
+    - 62157
+    - 62157
+  label: 〔九〕親依止根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-718
+    span:
+    - body
+    - 62162
+    - 62162
+  label: 六四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-719
+    span:
+    - body
+    - 62224
+    - 62224
+  label: 六四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-720
+    span:
+    - body
+    - 62317
+    - 62317
+  label: 〔一〇〕前生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-721
+    span:
+    - body
+    - 62321
+    - 62321
+  label: 六四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-722
+    span:
+    - body
+    - 62363
+    - 62363
+  label: 六四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-723
+    span:
+    - body
+    - 62454
+    - 62454
+  label: 〔一一〕後生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-724
+    span:
+    - body
+    - 62459
+    - 62459
+  label: 六四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-725
+    span:
+    - body
+    - 62491
+    - 62491
+  label: 〔一二〕修習根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-726
+    span:
+    - body
+    - 62496
+    - 62496
+  label: 六四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-727
+    span:
+    - body
+    - 62542
+    - 62542
+  label: 〔一三〕業根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-728
+    span:
+    - body
+    - 62546
+    - 62546
+  label: 六四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-729
+    span:
+    - body
+    - 62611
+    - 62611
+  label: 六四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-730
+    span:
+    - body
+    - 62768
+    - 62768
+  label: 〔一四〕異熟根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-731
+    span:
+    - body
+    - 62773
+    - 62773
+  label: 六五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-732
+    span:
+    - body
+    - 62833
+    - 62833
+  label: 六五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-733
+    span:
+    - body
+    - 62905
+    - 62905
+  label: 〔一五〕食根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-734
+    span:
+    - body
+    - 62909
+    - 62909
+  label: 六五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-735
+    span:
+    - body
+    - 62960
+    - 62960
+  label: 六五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-736
+    span:
+    - body
+    - 63455
+    - 63455
+  label: 〔一六〕根根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-737
+    span:
+    - body
+    - 63459
+    - 63459
+  label: 六五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-738
+    span:
+    - body
+    - 63521
+    - 63521
+  label: 六五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-739
+    span:
+    - body
+    - 64681
+    - 64681
+  label: 〔一七〕靜慮根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-740
+    span:
+    - body
+    - 64686
+    - 64686
+  label: 六五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-741
+    span:
+    - body
+    - 64734
+    - 64734
+  label: 六五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-742
+    span:
+    - body
+    - 65303
+    - 65303
+  label: 〔一八〕道根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-743
+    span:
+    - body
+    - 65307
+    - 65307
+  label: 六五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-744
+    span:
+    - body
+    - 65365
+    - 65365
+  label: 六五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-745
+    span:
+    - body
+    - 66257
+    - 66257
+  label: 〔一九〕相應根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-746
+    span:
+    - body
+    - 66262
+    - 66262
+  label: 六六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-747
+    span:
+    - body
+    - 66317
+    - 66317
+  label: 六六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-748
+    span:
+    - body
+    - 66348
+    - 66348
+  label: 〔二〇〕不相應根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-749
+    span:
+    - body
+    - 66353
+    - 66353
+  label: 六六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-750
+    span:
+    - body
+    - 66427
+    - 66427
+  label: 六六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-751
+    span:
+    - body
+    - 66594
+    - 66594
+  label: 〔二一〕有根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-752
+    span:
+    - body
+    - 66598
+    - 66598
+  label: 六六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-753
+    span:
+    - body
+    - 66678
+    - 66678
+  label: 六六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-754
+    span:
+    - body
+    - 66878
+    - 66878
+  label: 六六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-755
+    span:
+    - body
+    - 67009
+    - 67009
+  label: 〔二二〕無有根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-756
+    span:
+    - body
+    - 67014
+    - 67014
+  label: 六六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-757
+    span:
+    - body
+    - 67047
+    - 67047
+  label: 六六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-758
+    span:
+    - body
+    - 67092
+    - 67092
+  label: 〔二三〕去根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-759
+    span:
+    - body
+    - 67096
+    - 67096
+  label: 六六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-760
+    span:
+    - body
+    - 67130
+    - 67130
+  label: 六七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-761
+    span:
+    - body
+    - 67174
+    - 67174
+  label: 〔二四〕不去根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-762
+    span:
+    - body
+    - 67179
+    - 67179
+  label: 六七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-763
+    span:
+    - body
+    - 67259
+    - 67259
+  label: 六七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-764
+    span:
+    - body
+    - 67456
+    - 67456
+  label: 六七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-765
+    span:
+    - body
+    - 67587
+    - 67587
+  label: 第三節　問分之逆摘出
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-766
+    span:
+    - body
+    - 67596
+    - 67596
+  label: 六七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-767
+    span:
+    - body
+    - 67712
+    - 67712
+  label: 六七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-768
+    span:
+    - body
+    - 67834
+    - 67834
+  label: 六七六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-769
+    span:
+    - body
+    - 67958
+    - 67958
+  label: 六七七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-770
+    span:
+    - body
+    - 67996
+    - 67996
+  label: 六七八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-771
+    span:
+    - body
+    - 68037
+    - 68037
+  label: 第四節　問分逆〔答〕數
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-772
+    span:
+    - body
+    - 68045
+    - 68045
+  label: 〔一〕非因根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-773
+    span:
+    - body
+    - 68049
+    - 68049
+  label: 六七九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-774
+    span:
+    - body
+    - 68189
+    - 68189
+  label: 六八〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-775
+    span:
+    - body
+    - 68330
+    - 68330
+  label: 六八一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-776
+    span:
+    - body
+    - 68471
+    - 68471
+  label: 六八二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-777
+    span:
+    - body
+    - 68606
+    - 68606
+  label: 六八三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-778
+    span:
+    - body
+    - 68737
+    - 68737
+  label: 六八四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-779
+    span:
+    - body
+    - 68866
+    - 68866
+  label: 六八五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-780
+    span:
+    - body
+    - 68993
+    - 68993
+  label: 六八六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-781
+    span:
+    - body
+    - 69108
+    - 69108
+  label: 六八七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-782
+    span:
+    - body
+    - 69222
+    - 69222
+  label: 六八八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-783
+    span:
+    - body
+    - 69320
+    - 69320
+  label: 六八九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-784
+    span:
+    - body
+    - 69390
+    - 69390
+  label: 六九〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-785
+    span:
+    - body
+    - 69444
+    - 69444
+  label: 六九一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-786
+    span:
+    - body
+    - 69490
+    - 69490
+  label: 六九二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-787
+    span:
+    - body
+    - 69532
+    - 69532
+  label: 六九三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-788
+    span:
+    - body
+    - 69588
+    - 69588
+  label: 六九四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-789
+    span:
+    - body
+    - 69637
+    - 69637
+  label: 〔二〕非所緣根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-790
+    span:
+    - body
+    - 69642
+    - 69642
+  label: 六九五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-791
+    span:
+    - body
+    - 69784
+    - 69784
+  label: 六九六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-792
+    span:
+    - body
+    - 69924
+    - 69924
+  label: 〔三〕非增上緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-793
+    span:
+    - body
+    - 69929
+    - 69929
+  label: 〔四〕非無間緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-794
+    span:
+    - body
+    - 69934
+    - 69934
+  label: 〔五〕非等無間緣．皆如因根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-795
+    span:
+    - body
+    - 69944
+    - 69944
+  label: 〔六〕非俱生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-796
+    span:
+    - body
+    - 69949
+    - 69949
+  label: 六九七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-797
+    span:
+    - body
+    - 70090
+    - 70090
+  label: 六九八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-798
+    span:
+    - body
+    - 70240
+    - 70240
+  label: 〔七〕非相互根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-799
+    span:
+    - body
+    - 70245
+    - 70245
+  label: 六九九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-800
+    span:
+    - body
+    - 70387
+    - 70387
+  label: 七〇〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-801
+    span:
+    - body
+    - 70523
+    - 70523
+  label: 七〇一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-802
+    span:
+    - body
+    - 70653
+    - 70653
+  label: 〔八〕非依止根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-803
+    span:
+    - body
+    - 70658
+    - 70658
+  label: 七〇二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-804
+    span:
+    - body
+    - 70798
+    - 70798
+  label: 七〇三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-805
+    span:
+    - body
+    - 70934
+    - 70934
+  label: 七〇四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-806
+    span:
+    - body
+    - 71050
+    - 71050
+  label: 〔九〕非親依止根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-807
+    span:
+    - body
+    - 71056
+    - 71056
+  label: 七〇五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-808
+    span:
+    - body
+    - 71197
+    - 71197
+  label: 七〇六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-809
+    span:
+    - body
+    - 71330
+    - 71330
+  label: 七〇七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-810
+    span:
+    - body
+    - 71446
+    - 71446
+  label: 七〇八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-811
+    span:
+    - body
+    - 71561
+    - 71561
+  label: 七〇九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-812
+    span:
+    - body
+    - 71677
+    - 71677
+  label: 〔一〇〕非前生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-813
+    span:
+    - body
+    - 71682
+    - 71682
+  label: 七一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-814
+    span:
+    - body
+    - 71823
+    - 71823
+  label: 七一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-815
+    span:
+    - body
+    - 71961
+    - 71961
+  label: 七一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-816
+    span:
+    - body
+    - 72090
+    - 72090
+  label: 七一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-817
+    span:
+    - body
+    - 72215
+    - 72215
+  label: 七一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-818
+    span:
+    - body
+    - 72310
+    - 72310
+  label: 〔一一〕非後生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-819
+    span:
+    - body
+    - 72316
+    - 72316
+  label: 七一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-820
+    span:
+    - body
+    - 72456
+    - 72456
+  label: 七一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-821
+    span:
+    - body
+    - 72593
+    - 72593
+  label: 七一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-822
+    span:
+    - body
+    - 72710
+    - 72710
+  label: 七一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-823
+    span:
+    - body
+    - 72825
+    - 72825
+  label: 七一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-824
+    span:
+    - body
+    - 72918
+    - 72918
+  label: 〔一二〕非修習緣如非因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-825
+    span:
+    - body
+    - 72928
+    - 72928
+  label: 〔一三〕非業根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-826
+    span:
+    - body
+    - 72933
+    - 72933
+  label: 七二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-827
+    span:
+    - body
+    - 73074
+    - 73074
+  label: 七二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-828
+    span:
+    - body
+    - 73126
+    - 73126
+  label: 七二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-829
+    span:
+    - body
+    - 73179
+    - 73179
+  label: 七二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-830
+    span:
+    - body
+    - 73256
+    - 73256
+  label: 七二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-831
+    span:
+    - body
+    - 73329
+    - 73329
+  label: 〔一四〕從非異熟緣如非因根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-832
+    span:
+    - body
+    - 73340
+    - 73340
+  label: 〔一五〕非食根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-833
+    span:
+    - body
+    - 73345
+    - 73345
+  label: 七二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-834
+    span:
+    - body
+    - 73423
+    - 73423
+  label: 七二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-835
+    span:
+    - body
+    - 73463
+    - 73463
+  label: 七二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-836
+    span:
+    - body
+    - 73575
+    - 73575
+  label: 七二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-837
+    span:
+    - body
+    - 73676
+    - 73676
+  label: 七二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-838
+    span:
+    - body
+    - 73762
+    - 73762
+  label: 七三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-839
+    span:
+    - body
+    - 73841
+    - 73841
+  label: 七三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-840
+    span:
+    - body
+    - 73902
+    - 73902
+  label: 七三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-841
+    span:
+    - body
+    - 73952
+    - 73952
+  label: 〔一六〕非根根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-842
+    span:
+    - body
+    - 73957
+    - 73957
+  label: 七三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-843
+    span:
+    - body
+    - 73985
+    - 73985
+  label: 七三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-844
+    span:
+    - body
+    - 74018
+    - 74018
+  label: 七三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-845
+    span:
+    - body
+    - 74130
+    - 74130
+  label: 七三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-846
+    span:
+    - body
+    - 74230
+    - 74230
+  label: 七三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-847
+    span:
+    - body
+    - 74347
+    - 74347
+  label: 七三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-848
+    span:
+    - body
+    - 74399
+    - 74399
+  label: 七三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-849
+    span:
+    - body
+    - 74444
+    - 74444
+  label: 〔一七〕從非靜慮緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-850
+    span:
+    - body
+    - 74451
+    - 74451
+  label: 〔一八〕從非道緣．應如非因緣廣說之
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-851
+    span:
+    - body
+    - 74465
+    - 74465
+  label: 〔一九〕非相應緣．應如相互根廣說之
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-852
+    span:
+    - body
+    - 74479
+    - 74479
+  label: 〔二〇〕非不相應根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-853
+    span:
+    - body
+    - 74485
+    - 74485
+  label: 七四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-854
+    span:
+    - body
+    - 74606
+    - 74606
+  label: 七四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-855
+    span:
+    - body
+    - 74727
+    - 74727
+  label: 七四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-856
+    span:
+    - body
+    - 74790
+    - 74790
+  label: 七四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-857
+    span:
+    - body
+    - 74885
+    - 74885
+  label: 七四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-858
+    span:
+    - body
+    - 74928
+    - 74928
+  label: 〔二一〕非有根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-859
+    span:
+    - body
+    - 74933
+    - 74933
+  label: 七四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-860
+    span:
+    - body
+    - 75055
+    - 75055
+  label: 七四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-861
+    span:
+    - body
+    - 75084
+    - 75084
+  label: 七四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-862
+    span:
+    - body
+    - 75143
+    - 75143
+  label: 七四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-863
+    span:
+    - body
+    - 75229
+    - 75229
+  label: 七四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-864
+    span:
+    - body
+    - 75266
+    - 75266
+  label: 七五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-865
+    span:
+    - body
+    - 75327
+    - 75327
+  label: 七五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-866
+    span:
+    - body
+    - 75347
+    - 75347
+  label: 〔二二〕於從非無有緣與非因十五．如是乃至非無有與非去等於非因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-867
+    span:
+    - body
+    - 75375
+    - 75375
+  label: 〔二三〕於從非去緣與非因十五云云
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-868
+    span:
+    - body
+    - 75389
+    - 75389
+  label: 〔二四〕於從非不去緣與非因九．如是與非所緣九．與非增上九．與非去九非不去緣等於非有緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-869
+    span:
+    - body
+    - 75426
+    - 75426
+  label: 第五節　問分順逆〔答〕數
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-870
+    span:
+    - body
+    - 75435
+    - 75435
+  label: 〔一〕因根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-871
+    span:
+    - body
+    - 75438
+    - 75438
+  label: 七五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-872
+    span:
+    - body
+    - 75540
+    - 75540
+  label: 七五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-873
+    span:
+    - body
+    - 75647
+    - 75647
+  label: 七五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-874
+    span:
+    - body
+    - 75751
+    - 75751
+  label: 七五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-875
+    span:
+    - body
+    - 75852
+    - 75852
+  label: 七五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-876
+    span:
+    - body
+    - 75956
+    - 75956
+  label: 七五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-877
+    span:
+    - body
+    - 76060
+    - 76060
+  label: 七五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-878
+    span:
+    - body
+    - 76161
+    - 76161
+  label: 七五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-879
+    span:
+    - body
+    - 76259
+    - 76259
+  label: 七六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-880
+    span:
+    - body
+    - 76359
+    - 76359
+  label: 七六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-881
+    span:
+    - body
+    - 76457
+    - 76457
+  label: 七六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-882
+    span:
+    - body
+    - 76558
+    - 76558
+  label: 七六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-883
+    span:
+    - body
+    - 76656
+    - 76656
+  label: 七六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-884
+    span:
+    - body
+    - 76751
+    - 76751
+  label: 七六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-885
+    span:
+    - body
+    - 76849
+    - 76849
+  label: 七六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-886
+    span:
+    - body
+    - 76947
+    - 76947
+  label: 七六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-887
+    span:
+    - body
+    - 77042
+    - 77042
+  label: 七六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-888
+    span:
+    - body
+    - 77134
+    - 77134
+  label: 七六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-889
+    span:
+    - body
+    - 77229
+    - 77229
+  label: 七七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-890
+    span:
+    - body
+    - 77320
+    - 77320
+  label: 七七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-891
+    span:
+    - body
+    - 77418
+    - 77418
+  label: 七七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-892
+    span:
+    - body
+    - 77510
+    - 77510
+  label: 七七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-893
+    span:
+    - body
+    - 77605
+    - 77605
+  label: 七七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-894
+    span:
+    - body
+    - 77700
+    - 77700
+  label: 七七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-895
+    span:
+    - body
+    - 77789
+    - 77789
+  label: 七七六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-896
+    span:
+    - body
+    - 77881
+    - 77881
+  label: 〔二〕所緣根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-897
+    span:
+    - body
+    - 77885
+    - 77885
+  label: 七七七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-898
+    span:
+    - body
+    - 78006
+    - 78006
+  label: 七七八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-899
+    span:
+    - body
+    - 78119
+    - 78119
+  label: 七七九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-900
+    span:
+    - body
+    - 78229
+    - 78229
+  label: 七八〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-901
+    span:
+    - body
+    - 78332
+    - 78332
+  label: 七八一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-902
+    span:
+    - body
+    - 78436
+    - 78436
+  label: 七八二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-903
+    span:
+    - body
+    - 78534
+    - 78534
+  label: 〔三〕增上根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-904
+    span:
+    - body
+    - 78538
+    - 78538
+  label: 七八三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-905
+    span:
+    - body
+    - 78659
+    - 78659
+  label: 七八四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-906
+    span:
+    - body
+    - 78772
+    - 78772
+  label: 七八五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-907
+    span:
+    - body
+    - 78882
+    - 78882
+  label: 七八六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-908
+    span:
+    - body
+    - 78989
+    - 78989
+  label: 七八七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-909
+    span:
+    - body
+    - 79102
+    - 79102
+  label: 七八八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-910
+    span:
+    - body
+    - 79206
+    - 79206
+  label: 七八九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-911
+    span:
+    - body
+    - 79304
+    - 79304
+  label: 七九〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-912
+    span:
+    - body
+    - 79410
+    - 79410
+  label: 七九一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-913
+    span:
+    - body
+    - 79511
+    - 79511
+  label: 七九二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-914
+    span:
+    - body
+    - 79615
+    - 79615
+  label: 七九三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-915
+    span:
+    - body
+    - 79719
+    - 79719
+  label: 七九四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-916
+    span:
+    - body
+    - 79817
+    - 79817
+  label: 七九五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-917
+    span:
+    - body
+    - 79918
+    - 79918
+  label: 七九六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-918
+    span:
+    - body
+    - 80016
+    - 80016
+  label: 七九七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-919
+    span:
+    - body
+    - 80117
+    - 80117
+  label: 七九八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-920
+    span:
+    - body
+    - 80212
+    - 80212
+  label: 七九九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-921
+    span:
+    - body
+    - 80310
+    - 80310
+  label: 八〇〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-922
+    span:
+    - body
+    - 80406
+    - 80406
+  label: 八〇一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-923
+    span:
+    - body
+    - 80497
+    - 80497
+  label: 八〇二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-924
+    span:
+    - body
+    - 80591
+    - 80591
+  label: 八〇三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-925
+    span:
+    - body
+    - 80691
+    - 80691
+  label: 八〇四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-926
+    span:
+    - body
+    - 80785
+    - 80785
+  label: 八〇五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-927
+    span:
+    - body
+    - 80882
+    - 80882
+  label: 八〇六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-928
+    span:
+    - body
+    - 80979
+    - 80979
+  label: 八〇七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-929
+    span:
+    - body
+    - 81070
+    - 81070
+  label: 八〇八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-930
+    span:
+    - body
+    - 81164
+    - 81164
+  label: 八〇九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-931
+    span:
+    - body
+    - 81261
+    - 81261
+  label: 八一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-932
+    span:
+    - body
+    - 81352
+    - 81352
+  label: 八一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-933
+    span:
+    - body
+    - 81447
+    - 81447
+  label: 八一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-934
+    span:
+    - body
+    - 81542
+    - 81542
+  label: 八一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-935
+    span:
+    - body
+    - 81631
+    - 81631
+  label: 八一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-936
+    span:
+    - body
+    - 81723
+    - 81723
+  label: 〔四〕無間根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-937
+    span:
+    - body
+    - 81727
+    - 81727
+  label: 八一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-938
+    span:
+    - body
+    - 81827
+    - 81827
+  label: 八一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-939
+    span:
+    - body
+    - 81934
+    - 81934
+  label: 八一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-940
+    span:
+    - body
+    - 82038
+    - 82038
+  label: 八一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-941
+    span:
+    - body
+    - 82142
+    - 82142
+  label: 〔五〕等無間根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-942
+    span:
+    - body
+    - 82147
+    - 82147
+  label: 八一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-943
+    span:
+    - body
+    - 82248
+    - 82248
+  label: 八二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-944
+    span:
+    - body
+    - 82337
+    - 82337
+  label: 八二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-945
+    span:
+    - body
+    - 82441
+    - 82441
+  label: 八二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-946
+    span:
+    - body
+    - 82545
+    - 82545
+  label: 〔六〕俱生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-947
+    span:
+    - body
+    - 82549
+    - 82549
+  label: 八二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-948
+    span:
+    - body
+    - 82656
+    - 82656
+  label: 八二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-949
+    span:
+    - body
+    - 82766
+    - 82766
+  label: 八二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-950
+    span:
+    - body
+    - 82873
+    - 82873
+  label: 八二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-951
+    span:
+    - body
+    - 82977
+    - 82977
+  label: 八二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-952
+    span:
+    - body
+    - 83084
+    - 83084
+  label: 八二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-953
+    span:
+    - body
+    - 83188
+    - 83188
+  label: 八二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-954
+    span:
+    - body
+    - 83295
+    - 83295
+  label: 八三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-955
+    span:
+    - body
+    - 83398
+    - 83398
+  label: 八三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-956
+    span:
+    - body
+    - 83499
+    - 83499
+  label: 八三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-957
+    span:
+    - body
+    - 83603
+    - 83603
+  label: 八三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-958
+    span:
+    - body
+    - 83704
+    - 83704
+  label: 〔七〕相互根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-959
+    span:
+    - body
+    - 83708
+    - 83708
+  label: 八三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-960
+    span:
+    - body
+    - 83810
+    - 83810
+  label: 八三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-961
+    span:
+    - body
+    - 83917
+    - 83917
+  label: 八三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-962
+    span:
+    - body
+    - 84021
+    - 84021
+  label: 八三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-963
+    span:
+    - body
+    - 84125
+    - 84125
+  label: 八三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-964
+    span:
+    - body
+    - 84229
+    - 84229
+  label: 八三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-965
+    span:
+    - body
+    - 84330
+    - 84330
+  label: 八四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-966
+    span:
+    - body
+    - 84430
+    - 84430
+  label: 〔八〕依止根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-967
+    span:
+    - body
+    - 84434
+    - 84434
+  label: 八四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-968
+    span:
+    - body
+    - 84562
+    - 84562
+  label: 八四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-969
+    span:
+    - body
+    - 84691
+    - 84691
+  label: 八四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-970
+    span:
+    - body
+    - 84801
+    - 84801
+  label: 八四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-971
+    span:
+    - body
+    - 84911
+    - 84911
+  label: 八四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-972
+    span:
+    - body
+    - 85021
+    - 85021
+  label: 八四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-973
+    span:
+    - body
+    - 85128
+    - 85128
+  label: 八四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-974
+    span:
+    - body
+    - 85235
+    - 85235
+  label: 八四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-975
+    span:
+    - body
+    - 85342
+    - 85342
+  label: 八四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-976
+    span:
+    - body
+    - 85446
+    - 85446
+  label: 八五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-977
+    span:
+    - body
+    - 85543
+    - 85543
+  label: 八五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-978
+    span:
+    - body
+    - 85647
+    - 85647
+  label: 八五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-979
+    span:
+    - body
+    - 85757
+    - 85757
+  label: 八五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-980
+    span:
+    - body
+    - 85864
+    - 85864
+  label: 八五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-981
+    span:
+    - body
+    - 85968
+    - 85968
+  label: 八五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-982
+    span:
+    - body
+    - 86075
+    - 86075
+  label: 八五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-983
+    span:
+    - body
+    - 86179
+    - 86179
+  label: 八五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-984
+    span:
+    - body
+    - 86286
+    - 86286
+  label: 八五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-985
+    span:
+    - body
+    - 86390
+    - 86390
+  label: 八五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-986
+    span:
+    - body
+    - 86491
+    - 86491
+  label: 八六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-987
+    span:
+    - body
+    - 86594
+    - 86594
+  label: 八六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-988
+    span:
+    - body
+    - 86695
+    - 86695
+  label: 〔九〕親依止根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-989
+    span:
+    - body
+    - 86700
+    - 86700
+  label: 八六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-990
+    span:
+    - body
+    - 86820
+    - 86820
+  label: 八六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-991
+    span:
+    - body
+    - 86933
+    - 86933
+  label: 八六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-992
+    span:
+    - body
+    - 87037
+    - 87037
+  label: 八六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-993
+    span:
+    - body
+    - 87135
+    - 87135
+  label: 八六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-994
+    span:
+    - body
+    - 87242
+    - 87242
+  label: 八六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-995
+    span:
+    - body
+    - 87346
+    - 87346
+  label: 八六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-996
+    span:
+    - body
+    - 87462
+    - 87462
+  label: 八六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-997
+    span:
+    - body
+    - 87567
+    - 87567
+  label: 〔一〇〕前生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-998
+    span:
+    - body
+    - 87571
+    - 87571
+  label: 八七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-999
+    span:
+    - body
+    - 87682
+    - 87682
+  label: 八七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1000
+    span:
+    - body
+    - 87795
+    - 87795
+  label: 八七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1001
+    span:
+    - body
+    - 87902
+    - 87902
+  label: 八七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1002
+    span:
+    - body
+    - 88012
+    - 88012
+  label: 八七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1003
+    span:
+    - body
+    - 88116
+    - 88116
+  label: 八七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1004
+    span:
+    - body
+    - 88220
+    - 88220
+  label: 八七六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1005
+    span:
+    - body
+    - 88318
+    - 88318
+  label: 八七七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1006
+    span:
+    - body
+    - 88422
+    - 88422
+  label: 〔一一〕後生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1007
+    span:
+    - body
+    - 88427
+    - 88427
+  label: 八七八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1008
+    span:
+    - body
+    - 88539
+    - 88539
+  label: 八七九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1009
+    span:
+    - body
+    - 88649
+    - 88649
+  label: 〔一二〕修習根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1010
+    span:
+    - body
+    - 88654
+    - 88654
+  label: 八八〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1011
+    span:
+    - body
+    - 88765
+    - 88765
+  label: 八八一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1012
+    span:
+    - body
+    - 88869
+    - 88869
+  label: 〔一三〕業根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1013
+    span:
+    - body
+    - 88873
+    - 88873
+  label: 八八二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1014
+    span:
+    - body
+    - 88994
+    - 88994
+  label: 八八三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1015
+    span:
+    - body
+    - 89112
+    - 89112
+  label: 八八四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1016
+    span:
+    - body
+    - 89216
+    - 89216
+  label: 八八五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1017
+    span:
+    - body
+    - 89320
+    - 89320
+  label: 八八六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1018
+    span:
+    - body
+    - 89421
+    - 89421
+  label: 八八七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1019
+    span:
+    - body
+    - 89519
+    - 89519
+  label: 八八八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1020
+    span:
+    - body
+    - 89620
+    - 89620
+  label: 八八九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1021
+    span:
+    - body
+    - 89721
+    - 89721
+  label: 八九〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1022
+    span:
+    - body
+    - 89818
+    - 89818
+  label: 八九一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1023
+    span:
+    - body
+    - 89913
+    - 89913
+  label: 八九二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1024
+    span:
+    - body
+    - 90011
+    - 90011
+  label: 八九三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1025
+    span:
+    - body
+    - 90106
+    - 90106
+  label: 〔一四〕異熟根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1026
+    span:
+    - body
+    - 90111
+    - 90111
+  label: 八九四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1027
+    span:
+    - body
+    - 90213
+    - 90213
+  label: 八九五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1028
+    span:
+    - body
+    - 90320
+    - 90320
+  label: 八九六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1029
+    span:
+    - body
+    - 90424
+    - 90424
+  label: 八九七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1030
+    span:
+    - body
+    - 90525
+    - 90525
+  label: 八九八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1031
+    span:
+    - body
+    - 90629
+    - 90629
+  label: 八九九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1032
+    span:
+    - body
+    - 90730
+    - 90730
+  label: 〔一五〕食根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1033
+    span:
+    - body
+    - 90734
+    - 90734
+  label: 九〇〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1034
+    span:
+    - body
+    - 90844
+    - 90844
+  label: 九〇一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1035
+    span:
+    - body
+    - 90956
+    - 90956
+  label: 九〇二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1036
+    span:
+    - body
+    - 91062
+    - 91062
+  label: 九〇三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1037
+    span:
+    - body
+    - 91165
+    - 91165
+  label: 九〇四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1038
+    span:
+    - body
+    - 91265
+    - 91265
+  label: 九〇五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1039
+    span:
+    - body
+    - 91340
+    - 91340
+  label: 九〇六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1040
+    span:
+    - body
+    - 91443
+    - 91443
+  label: 九〇七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1041
+    span:
+    - body
+    - 91543
+    - 91543
+  label: 九〇八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1042
+    span:
+    - body
+    - 91640
+    - 91640
+  label: 九〇九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1043
+    span:
+    - body
+    - 91740
+    - 91740
+  label: 九一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1044
+    span:
+    - body
+    - 91837
+    - 91837
+  label: 九一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1045
+    span:
+    - body
+    - 91941
+    - 91941
+  label: 九一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1046
+    span:
+    - body
+    - 92042
+    - 92042
+  label: 九一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1047
+    span:
+    - body
+    - 92140
+    - 92140
+  label: 九一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1048
+    span:
+    - body
+    - 92241
+    - 92241
+  label: 九一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1049
+    span:
+    - body
+    - 92342
+    - 92342
+  label: 九一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1050
+    span:
+    - body
+    - 92440
+    - 92440
+  label: 九一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1051
+    span:
+    - body
+    - 92535
+    - 92535
+  label: 九一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1052
+    span:
+    - body
+    - 92633
+    - 92633
+  label: 九一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1053
+    span:
+    - body
+    - 92728
+    - 92728
+  label: 九二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1054
+    span:
+    - body
+    - 92831
+    - 92831
+  label: 九二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1055
+    span:
+    - body
+    - 92932
+    - 92932
+  label: 九二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1056
+    span:
+    - body
+    - 93030
+    - 93030
+  label: 九二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1057
+    span:
+    - body
+    - 93131
+    - 93131
+  label: 九二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1058
+    span:
+    - body
+    - 93232
+    - 93232
+  label: 九二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1059
+    span:
+    - body
+    - 93330
+    - 93330
+  label: 九二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1060
+    span:
+    - body
+    - 93425
+    - 93425
+  label: 九二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1061
+    span:
+    - body
+    - 93523
+    - 93523
+  label: 九二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1062
+    span:
+    - body
+    - 93618
+    - 93618
+  label: 九二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1063
+    span:
+    - body
+    - 93719
+    - 93719
+  label: 九三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1064
+    span:
+    - body
+    - 93813
+    - 93813
+  label: 九三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1065
+    span:
+    - body
+    - 93911
+    - 93911
+  label: 九三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1066
+    span:
+    - body
+    - 94009
+    - 94009
+  label: 九三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1067
+    span:
+    - body
+    - 94101
+    - 94101
+  label: 九三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1068
+    span:
+    - body
+    - 94196
+    - 94196
+  label: 〔一六〕根根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1069
+    span:
+    - body
+    - 94200
+    - 94200
+  label: 九三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1070
+    span:
+    - body
+    - 94312
+    - 94312
+  label: 九三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1071
+    span:
+    - body
+    - 94425
+    - 94425
+  label: 九三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1072
+    span:
+    - body
+    - 94535
+    - 94535
+  label: 九三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1073
+    span:
+    - body
+    - 94642
+    - 94642
+  label: 九三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1074
+    span:
+    - body
+    - 94746
+    - 94746
+  label: 九四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1075
+    span:
+    - body
+    - 94852
+    - 94852
+  label: 九四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1076
+    span:
+    - body
+    - 94956
+    - 94956
+  label: 九四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1077
+    span:
+    - body
+    - 95057
+    - 95057
+  label: 九四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1078
+    span:
+    - body
+    - 95161
+    - 95161
+  label: 九四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1079
+    span:
+    - body
+    - 95265
+    - 95265
+  label: 九四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1080
+    span:
+    - body
+    - 95366
+    - 95366
+  label: 九四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1081
+    span:
+    - body
+    - 95464
+    - 95464
+  label: 九四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1082
+    span:
+    - body
+    - 95565
+    - 95565
+  label: 九四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1083
+    span:
+    - body
+    - 95663
+    - 95663
+  label: 九四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1084
+    span:
+    - body
+    - 97085
+    - 97085
+  label: 九五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1085
+    span:
+    - body
+    - 97182
+    - 97182
+  label: 九五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1086
+    span:
+    - body
+    - 97274
+    - 97274
+  label: 九五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1087
+    span:
+    - body
+    - 97369
+    - 97369
+  label: 九五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1088
+    span:
+    - body
+    - 97464
+    - 97464
+  label: 九五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1089
+    span:
+    - body
+    - 97553
+    - 97553
+  label: 九五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1090
+    span:
+    - body
+    - 97645
+    - 97645
+  label: 〔一七〕靜慮根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1091
+    span:
+    - body
+    - 97650
+    - 97650
+  label: 九五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1092
+    span:
+    - body
+    - 97762
+    - 97762
+  label: 九五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1093
+    span:
+    - body
+    - 98679
+    - 98679
+  label: 〔一八〕道根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1094
+    span:
+    - body
+    - 98683
+    - 98683
+  label: 九五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1095
+    span:
+    - body
+    - 98795
+    - 98795
+  label: 九五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1096
+    span:
+    - body
+    - 100215
+    - 100215
+  label: 〔一九〕相應根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1097
+    span:
+    - body
+    - 100220
+    - 100220
+  label: 九六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1098
+    span:
+    - body
+    - 100316
+    - 100316
+  label: 九六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1099
+    span:
+    - body
+    - 100365
+    - 100365
+  label: 〔二〇〕不相應根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1100
+    span:
+    - body
+    - 100370
+    - 100370
+  label: 九六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1101
+    span:
+    - body
+    - 100482
+    - 100482
+  label: 九六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1102
+    span:
+    - body
+    - 100595
+    - 100595
+  label: 九六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1103
+    span:
+    - body
+    - 100705
+    - 100705
+  label: 九六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1104
+    span:
+    - body
+    - 100812
+    - 100812
+  label: 九六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1105
+    span:
+    - body
+    - 100919
+    - 100919
+  label: 九六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1106
+    span:
+    - body
+    - 101029
+    - 101029
+  label: 九六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1107
+    span:
+    - body
+    - 101136
+    - 101136
+  label: 九六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1108
+    span:
+    - body
+    - 101240
+    - 101240
+  label: 九七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1109
+    span:
+    - body
+    - 101337
+    - 101337
+  label: 九七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1110
+    span:
+    - body
+    - 101441
+    - 101441
+  label: 九七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1111
+    span:
+    - body
+    - 101548
+    - 101548
+  label: 九七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1112
+    span:
+    - body
+    - 101652
+    - 101652
+  label: 九七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1113
+    span:
+    - body
+    - 101756
+    - 101756
+  label: 九七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1114
+    span:
+    - body
+    - 101792
+    - 101792
+  label: 九七六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1115
+    span:
+    - body
+    - 101893
+    - 101893
+  label: 〔二一〕有根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1116
+    span:
+    - body
+    - 101897
+    - 101897
+  label: 九七七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1117
+    span:
+    - body
+    - 102029
+    - 102029
+  label: 九七八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1118
+    span:
+    - body
+    - 102161
+    - 102161
+  label: 九七九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1119
+    span:
+    - body
+    - 102290
+    - 102290
+  label: 九八〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1120
+    span:
+    - body
+    - 102402
+    - 102402
+  label: 九八一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1121
+    span:
+    - body
+    - 102512
+    - 102512
+  label: 九八二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1122
+    span:
+    - body
+    - 102625
+    - 102625
+  label: 九八三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1123
+    span:
+    - body
+    - 102738
+    - 102738
+  label: 九八四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1124
+    span:
+    - body
+    - 102848
+    - 102848
+  label: 九八五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1125
+    span:
+    - body
+    - 102961
+    - 102961
+  label: 九八六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1126
+    span:
+    - body
+    - 103071
+    - 103071
+  label: 九八七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1127
+    span:
+    - body
+    - 103178
+    - 103178
+  label: 九八八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1128
+    span:
+    - body
+    - 103285
+    - 103285
+  label: 九八九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1129
+    span:
+    - body
+    - 103395
+    - 103395
+  label: 九九〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1130
+    span:
+    - body
+    - 103507
+    - 103507
+  label: 九九一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1131
+    span:
+    - body
+    - 103614
+    - 103614
+  label: 九九二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1132
+    span:
+    - body
+    - 103724
+    - 103724
+  label: 九九三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1133
+    span:
+    - body
+    - 103828
+    - 103828
+  label: 九九四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1134
+    span:
+    - body
+    - 103932
+    - 103932
+  label: 九九五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1135
+    span:
+    - body
+    - 104030
+    - 104030
+  label: 九九六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1136
+    span:
+    - body
+    - 104134
+    - 104134
+  label: 九九七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1137
+    span:
+    - body
+    - 104244
+    - 104244
+  label: 九九八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1138
+    span:
+    - body
+    - 104351
+    - 104351
+  label: 九九九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1139
+    span:
+    - body
+    - 104455
+    - 104455
+  label: 一〇〇〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1140
+    span:
+    - body
+    - 104560
+    - 104560
+  label: 一〇〇一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1141
+    span:
+    - body
+    - 104663
+    - 104663
+  label: 一〇〇二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1142
+    span:
+    - body
+    - 104769
+    - 104769
+  label: 一〇〇三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1143
+    span:
+    - body
+    - 104872
+    - 104872
+  label: 一〇〇四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1144
+    span:
+    - body
+    - 104972
+    - 104972
+  label: 一〇〇五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1145
+    span:
+    - body
+    - 105075
+    - 105075
+  label: 一〇〇六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1146
+    span:
+    - body
+    - 105175
+    - 105175
+  label: 〔二二至二四〕無有根、去根、不去根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1147
+    span:
+    - body
+    - 105188
+    - 105188
+  label: 一〇〇七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1148
+    span:
+    - body
+    - 105244
+    - 105244
+  label: 第六節　問分之逆順〔答〕數
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1149
+    span:
+    - body
+    - 105254
+    - 105254
+  label: 〔一〕非因根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1150
+    span:
+    - body
+    - 105258
+    - 105258
+  label: 一〇〇八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1151
+    span:
+    - body
+    - 105359
+    - 105359
+  label: 一〇〇九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1152
+    span:
+    - body
+    - 105460
+    - 105460
+  label: 一〇一〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1153
+    span:
+    - body
+    - 105562
+    - 105562
+  label: 一〇一一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1154
+    span:
+    - body
+    - 105654
+    - 105654
+  label: 一〇一二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1155
+    span:
+    - body
+    - 105746
+    - 105746
+  label: 一〇一三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1156
+    span:
+    - body
+    - 105820
+    - 105820
+  label: 一〇一四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1157
+    span:
+    - body
+    - 105894
+    - 105894
+  label: 一〇一五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1158
+    span:
+    - body
+    - 105953
+    - 105953
+  label: 一〇一六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1159
+    span:
+    - body
+    - 106008
+    - 106008
+  label: 一〇一七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1160
+    span:
+    - body
+    - 106054
+    - 106054
+  label: 一〇一八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1161
+    span:
+    - body
+    - 106099
+    - 106099
+  label: 一〇一九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1162
+    span:
+    - body
+    - 106152
+    - 106152
+  label: 一〇二〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1163
+    span:
+    - body
+    - 106185
+    - 106185
+  label: 一〇二一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1164
+    span:
+    - body
+    - 106238
+    - 106238
+  label: 〔二〕非所緣根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1165
+    span:
+    - body
+    - 106243
+    - 106243
+  label: 一〇二二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1166
+    span:
+    - body
+    - 106345
+    - 106345
+  label: 一〇二三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1167
+    span:
+    - body
+    - 106419
+    - 106419
+  label: 〔三〕非增上根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1168
+    span:
+    - body
+    - 106424
+    - 106424
+  label: 一〇二四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1169
+    span:
+    - body
+    - 106449
+    - 106449
+  label: 〔四〕非無間根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1170
+    span:
+    - body
+    - 106454
+    - 106454
+  label: 一〇二五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1171
+    span:
+    - body
+    - 106546
+    - 106546
+  label: 〔五〕非等無間根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1172
+    span:
+    - body
+    - 106552
+    - 106552
+  label: 一〇二六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1173
+    span:
+    - body
+    - 106632
+    - 106632
+  label: 〔六〕非俱生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1174
+    span:
+    - body
+    - 106637
+    - 106637
+  label: 一〇二七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1175
+    span:
+    - body
+    - 106714
+    - 106714
+  label: 一〇二八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1176
+    span:
+    - body
+    - 106795
+    - 106795
+  label: 一〇二九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1177
+    span:
+    - body
+    - 106871
+    - 106871
+  label: 〔七〕非相互根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1178
+    span:
+    - body
+    - 106876
+    - 106876
+  label: 一〇三〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1179
+    span:
+    - body
+    - 106970
+    - 106970
+  label: 一〇三一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1180
+    span:
+    - body
+    - 107066
+    - 107066
+  label: 一〇三二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1181
+    span:
+    - body
+    - 107142
+    - 107142
+  label: 〔八〕非依止根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1182
+    span:
+    - body
+    - 107147
+    - 107147
+  label: 一〇三三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1183
+    span:
+    - body
+    - 107220
+    - 107220
+  label: 一〇三四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1184
+    span:
+    - body
+    - 107293
+    - 107293
+  label: 一〇三五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1185
+    span:
+    - body
+    - 107365
+    - 107365
+  label: 〔九〕非親依止根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1186
+    span:
+    - body
+    - 107371
+    - 107371
+  label: 一〇三六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1187
+    span:
+    - body
+    - 107453
+    - 107453
+  label: 一〇三七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1188
+    span:
+    - body
+    - 107525
+    - 107525
+  label: 〔一〇〕非前生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1189
+    span:
+    - body
+    - 107530
+    - 107530
+  label: 一〇三八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1190
+    span:
+    - body
+    - 107629
+    - 107629
+  label: 一〇三九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1191
+    span:
+    - body
+    - 107729
+    - 107729
+  label: 一〇四〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1192
+    span:
+    - body
+    - 107804
+    - 107804
+  label: 〔一一〕非後生根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1193
+    span:
+    - body
+    - 107810
+    - 107810
+  label: 一〇四一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1194
+    span:
+    - body
+    - 107912
+    - 107912
+  label: 一〇四二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1195
+    span:
+    - body
+    - 107986
+    - 107986
+  label: 一〇四三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1196
+    span:
+    - body
+    - 108053
+    - 108053
+  label: 〔一二〕非修習根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1197
+    span:
+    - body
+    - 108059
+    - 108059
+  label: 一〇四四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1198
+    span:
+    - body
+    - 108161
+    - 108161
+  label: 一〇四五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1199
+    span:
+    - body
+    - 108241
+    - 108241
+  label: 〔一三至一四〕非業非異熟根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1200
+    span:
+    - body
+    - 108252
+    - 108252
+  label: 一〇四六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1201
+    span:
+    - body
+    - 108354
+    - 108354
+  label: 一〇四七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1202
+    span:
+    - body
+    - 108452
+    - 108452
+  label: 〔一五〕非食根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1203
+    span:
+    - body
+    - 108457
+    - 108457
+  label: 一〇四八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1204
+    span:
+    - body
+    - 108559
+    - 108559
+  label: 一〇四九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1205
+    span:
+    - body
+    - 108662
+    - 108662
+  label: 一〇五〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1206
+    span:
+    - body
+    - 108735
+    - 108735
+  label: 〔一六〕非根根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1207
+    span:
+    - body
+    - 108740
+    - 108740
+  label: 一〇五一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1208
+    span:
+    - body
+    - 108834
+    - 108834
+  label: 〔一七〕非靜慮根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1209
+    span:
+    - body
+    - 108840
+    - 108840
+  label: 一〇五二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1210
+    span:
+    - body
+    - 108876
+    - 108876
+  label: 〔一八〕非道根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1211
+    span:
+    - body
+    - 108881
+    - 108881
+  label: 一〇五三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1212
+    span:
+    - body
+    - 108908
+    - 108908
+  label: 〔一九〕非相應根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1213
+    span:
+    - body
+    - 108914
+    - 108914
+  label: 一〇五四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1214
+    span:
+    - body
+    - 109013
+    - 109013
+  label: 一〇五五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1215
+    span:
+    - body
+    - 109113
+    - 109113
+  label: 一〇五六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1216
+    span:
+    - body
+    - 109191
+    - 109191
+  label: 一〇五七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1217
+    span:
+    - body
+    - 109250
+    - 109250
+  label: 一〇五八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1218
+    span:
+    - body
+    - 109307
+    - 109307
+  label: 〔二〇〕非不相應根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1219
+    span:
+    - body
+    - 109313
+    - 109313
+  label: 一〇五九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1220
+    span:
+    - body
+    - 109408
+    - 109408
+  label: 一〇六〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1221
+    span:
+    - body
+    - 109499
+    - 109499
+  label: 一〇六一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1222
+    span:
+    - body
+    - 109580
+    - 109580
+  label: 一〇六二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1223
+    span:
+    - body
+    - 109646
+    - 109646
+  label: 一〇六三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1224
+    span:
+    - body
+    - 109712
+    - 109712
+  label: 一〇六四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1225
+    span:
+    - body
+    - 109745
+    - 109745
+  label: 一〇六五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1226
+    span:
+    - body
+    - 109783
+    - 109783
+  label: 一〇六六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1227
+    span:
+    - body
+    - 109832
+    - 109832
+  label: 一〇六七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1228
+    span:
+    - body
+    - 109867
+    - 109867
+  label: 一〇六八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1229
+    span:
+    - body
+    - 109916
+    - 109916
+  label: 〔二一〕非有根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1230
+    span:
+    - body
+    - 109921
+    - 109921
+  label: 一〇六九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1231
+    span:
+    - body
+    - 109967
+    - 109967
+  label: 一〇七〇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1232
+    span:
+    - body
+    - 110012
+    - 110012
+  label: 一〇七一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1233
+    span:
+    - body
+    - 110051
+    - 110051
+  label: 一〇七二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1234
+    span:
+    - body
+    - 110149
+    - 110149
+  label: 一〇七三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1235
+    span:
+    - body
+    - 110247
+    - 110247
+  label: 〔二二〕非無有根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1236
+    span:
+    - body
+    - 110253
+    - 110253
+  label: 一〇七四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1237
+    span:
+    - body
+    - 110281
+    - 110281
+  label: 〔二三〕非去根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1238
+    span:
+    - body
+    - 110286
+    - 110286
+  label: 一〇七五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1239
+    span:
+    - body
+    - 110313
+    - 110313
+  label: 〔二四〕非不去根
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0306_B_001-mulu-1240
+    span:
+    - body
+    - 110319
+    - 110319
+  label: 一〇七六
+  type: mulu
+  level: 1
+hash: sha256:e151588c55aff56ef9fe3fa9877c6d27127f6fffcf6a730e7975f35e813a8e59
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6v0306/b/v1/juan/0
 seq: 0
-front:
+body:
   text: 論部五發趣論凡例本論據日本大藏出版株式會社發行之日譯本重譯其原本為暹邏本兼參照巴利聖典出版協會本云日譯本卷後附載覺音注釋今亦重譯附之其原本為暹邏本五論注釋亦兼參照巴利聖典出版協會本云日譯本於論文行端行末標有數字上示暹邏本之頁數下示巴利本之頁數今一一仍之改用大寫數字標出文中內之語或句係日譯者插入今仍之文中節略語句日譯用虛點今一依前後文語氣用乃至或如是乃至等文中字之右角上有七號小寫數字者為注釋之號碼有號者為漢譯者訂證日譯本之筆誤或錯脫處概隨附論文或注釋每章節之後論首提要日譯者所加今仍之文中空一格者為日譯本別起一行處中華民國三十三年十二月漢譯校證者沙門芝峯謹識
   hash: sha256:7f758f709ccd19ac2b3bae4df62ed20bfa28d78f8aa980621fad63a1987d0e5e
   markers:
   - {type: 其他, offset: 0, content: 凡例, id: KR6v0306_B_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 發趣論
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/B/B06/B06n0007.xml
     old_id: B06n0007
-hash: sha256:aa59923dee420ef3294a88338582c5af0e6c99daac7ad4fe2f5e63a4a3c0965c
+hash: sha256:6cde74e6444b43f37be10ed47e57ad912e85b040cb90b50bd15c54e0124cae69
